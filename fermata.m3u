@@ -9818,3 +9818,36 @@ https://tvratu.my.id/nissa/index.mpd?id=8237&type=dash
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 #EXTVLCOPT:http-origin=http://www.vidio.com
 http://tvratu.my.id/nissa/index.mpd?id=782&type=dash
+
+#EXTINF:-1 tvg-id="Anhui TV" tvg-name="Anhui TV" group-title="CCTV & China Province Channel" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/39/Anhui_Television.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Anhui TV
+https://php.946985.filegear-sg.me/mytv265.php?id=AHTV
+#EXTINF:-1 tvg-id="Hunan.International.sg" tvg-name="Hunan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f5/HNTV_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="CCTV & China Province Channel" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" group-title="CCTV & China Province Channel" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Hunan TV
+https://php.946985.filegear-sg.me/mytv265.php?id=HNTV
+#EXTINF:-1 tvg-id="Jiangsu TV" tvg-name="Jiangsu TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/dc/Jiangsu_Broadcasting_Corporation.svg/250px-Jiangsu_Broadcasting_Corporation.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="CCTV & China Province Channel" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Jiangsu TV
+https://php.946985.filegear-sg.me/mytv265.php?id=JSTV
+#EXTINF:-1 tvg-id="HTV4.vn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png" group-title="Vietnam Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",HTV4 (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=9
+#EXTINF:-1 group-title="ELF | DETECTIVE CONAN",Crimson Love Letter (2017)
+https://hadeh.pitoyoabdi.workers.dev/Crimson%20Love%20Letter%20(2017).mp4
+#EXTINF:-1 group-title="TVMU | RADIO INDONESIA",ID | Radio Tarbiyah Sunnah
+https://radioislamindonesia.com/tarbiyah.mp3?_=1
+#EXTINF:-1 group-title="TVMU | RADIO INDONESIA",ID | Tarbiyah Sunnah
+https://radioislamindonesia.com/tarbiyah.mp3
+#EXTINF:-1 tvg-id="SCTV.id" tvg-name="" group-title="Vidio" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://i.postimg.cc/P5qgpkWY/427194.png",SCTV (Vidio Feed)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=http://tvratu.my.id/nissa/index.mpd?id=204.drm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+http://tvratu.my.id/nissa/index.mpd?id=204&type=dash
+#EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" group-title="Vidio" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://i.postimg.cc/pdGVvCzk/337233.png", Indosiar (Vidio Feed)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=http://tvratu.my.id/nissa/index.mpd?id=205.drm
+#KODIPROP:inputstream.adaptive.license_key=6a8b65c83036329e7185b9cd8cbdee29:0eb2beb5633f8e35cafab45af3d21de0
+http://tvratu.my.id/nissa/index.mpd?id=205&type=dash
