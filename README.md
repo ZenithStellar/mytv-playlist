@@ -11,8 +11,8 @@ fetched, decrypted and probed for valid video.
 
 ## Links
 
-    https://raw.githubusercontent.com/ZenithStellar/astro-playlist/main/astro.m3u
-    https://raw.githubusercontent.com/ZenithStellar/astro-playlist/main/astro_clean_backup.m3u
+    https://raw.githubusercontent.com/ZenithStellar/astro-playlist/main/fermata.m3u
+    https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/fermata.m3u
 
 ## Why the original playlist failed to play
 
