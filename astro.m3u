@@ -9810,3 +9810,248 @@ https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 #EXTINF:-1 group-title="TVMU | ☆OLAHRAGA☆",DZ COMBAT
 https://stitcher.pluto.tv/stitch/hls/channel/64df7ab4dfa32400083c517blivestitch/master.m3u8?deviceType=web&servertSideAds=false&deviceMake=safari&deviceVersion=1&deviceId=spencer&appVersion=1&deviceDNT=0&deviceModel=web&sid=f9f2b24b-6a97-11ef-9ed7-d66fb14cb385&profilesFromStream=true
+
+#EXTINF:-1 tvg-id="" ch-number="317" group-title="Izzat IPTV | Chinese" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://i.postimg.cc/8kWbFKrf/3842-removebg-preview.png",131 TVB Entertainment News
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa629c3640ce533c755509f67f75e610:af710a06fd67975b99db4a47a757b84b
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/5015/default_ott.mpd
+#EXTINF:-1 tvg-id="TVBClassic" group-title="Izzat IPTV | Chinese" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/425_144.png",TVB Classic
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=071448690a0ec9b27eb2c1a7d5e03010:933ae273b166baa8fb203eef1a7adbdf
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/5016/default_ott.mpd
+
+#EXTINF:-1 tvg-id="413.astro" group-title="Izzat IPTV | Movies" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/454_144.png" ,146 Showcase Movies
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+#KODIPROP:inputstream.adaptive.license_key=b8090c8361cc5cc5c1aac0ec2710de10:ca0d18538845bae2cb4f4a168036f174
+http://linearjitp-playback.astro.com.my/dash-wv/linear/5054/default_ott.mpd
+
+#EXTINF:-1 tvg-id="503" group-title="Izzat IPTV | Berita/News" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="http://linear-poster.astro.com.my/prod/logo/CGTN_v1.png",CGTN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fc66ef0ee35b5ba639dc0e13c5f8a910:9e706161f02fb99cb692d2965470494e
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/5019/default_ott.mpd
+#EXTINF:-1 tvg-id="516" group-title="Izzat IPTV | Berita/News" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="http://linear-poster.astro.com.my/prod/logo/CNBC_v1.png",CNBC Asia
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c3a38f1340531759a1ca97bc5d80c810:602827a870d49862d1a23f2912957b4c
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/900/default_ott.mpd
+#EXTINF:-1 tvg-id="521" group-title="Izzat IPTV | Berita/News" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="http://linear-poster.astro.com.my/prod/logo/DW_v1.png",DW English
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7edf3bd590cf337f721a2e5bec361510:13bb829ce4836ccf74071c45993978c5
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/9984/default_ott.mpd
+#EXTINF:-1 tvg-id="522" group-title="Izzat IPTV | Berita/News" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://iili.io/1mezTg.png",France24
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3b0c1cebd0c4518d600f52c354ed1910:76d409ffc4eaa012c61d8c31bd13df5d
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/9985/default_ott.mpd
+
+#EXTINF:-1 tvg-id="astro386" group-title="Izzat IPTV | Kids/Cartoon" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png",611 Astro Ceria (A)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b6e60ca0d28e8f97395f07b4e2e53a10:0f0ea6c3543c29d7f513eb886eb74f88
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://mvts.live/zes-ceria
+#EXTINF:-1 tvg-id="618.astro" tvg-name"Moonbug Kids" group-title="Izzat IPTV | Kids/Cartoon" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/465_144.png" ch-number="618",618 Moonbug Kids HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"irCTravcNDuHNLfs8K6hGg", "kid":"48t0mXEHhusQX6t7UkWZEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/5067/default_ott.mpd
+
+#EXTINF:-1 tvg-id="702.astro" group-title="Izzat IPTV | Entertainment/Variety" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/524_144.png",175 HITS Now
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4307def6a29bec082f8c93f1f98e5910:a4d49bda8cd29ba2888c732b4e7d9d63
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/5110/default_ott.mpd
+#EXTINF:-1 group-title="Izzat IPTV | Entertainment/Variety" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/91_144.png",181 AFN
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=346b9f41e2933748c8861f82932e0110:cf0cffb637b81598a27bd6b0d90d65a8
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/500/default_ott.mpd
+
+#EXTINF:-1 tvg-id="822.astro" group-title="Izzat IPTV | Sukan/Sports" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="http://linear-poster.astro.com.my/prod/logo/beIN_SPORTS3_V2.png",beIN Sports 3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={20c884ef8ed26b2762f8b1a78f2d1910:042a21bf236ca729b1e343ed6e0a6337}
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+http://linearjitp-playback.astro.com.my/dash-wv/linear/2705/default_ott.mpd
+
+#EXTINF:-1 tvg-id="BahrainSports1.bh@SD" tvg-logo="https://i.postimg.cc/N0pNbjXb/365192.png" group-title="Izzat IPTV | Middle East | Bahrain" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Bahrain Sports 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/manifest.mpd
+#EXTINF:-1 tvg-id="BahrainTV.bh@SD" tvg-logo="https://i.postimg.cc/8chXRBmr/365195.png" group-title="Izzat IPTV | Middle East | Bahrain" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Bahrain TV
+https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/manifest.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="Viutv" group-title="Izzat IPTV | Hong Kong/Macau" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://i.postimg.cc/zf9G6jNq/369759.png",Viutv (B)
+https://cdn.qd.je/163189.php?id=viu
+
+#EXTINF:-1 tvg-id="RinjaniTV.id@SD" group-title="Izzat IPTV | Mix Religion" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://lombokindustries.com/assunnah/zone/img/rinjanitv.png",Rinjani TV
+https://rinjanitv.cloud/hls/tvkabel.m3u8
+
+#EXTINF:-1 tvg-id="Dragon.TV.Intl.sg" tvg-name="Dragon TV" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format=%27png%27&Quality=85&ImageId=%279618808%27&EntityType=%27Item%27&EntityId=%27571966%27&Width=1920&Height=1080" group-title="Izzat IPTV | CCTV & China Province Channel" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" ,DRAGON TV FHD (MYTV Feed)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys": [{"kty": "oct", "k": "9kO6kgTrunpf/Tlwz7x5TA", "kid": "nWoTkVjdH82AfRz8hmfpZQ"}], "type": "temporary"}
+#KODIPROP:inputstream.adaptive.license_key=9d6a139158dd1fcd807d1cfc8667e965:f643ba9204ebba7a5ffd3970cfbc794c
+https://php.946985.filegear-sg.me/mytv265.php?id=DTV
+#EXTINF:-1 tvg-id="Jiangsu TV" tvg-name="Jiangsu TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/dc/Jiangsu_Broadcasting_Corporation.svg/250px-Jiangsu_Broadcasting_Corporation.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Izzat IPTV | CCTV & China Province Channel" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",JIANGSU TV FHD (Streaming Feed)
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="Zhejiang.Satellite.TV.hk" tvg-name="Zhejiang TV" tvg-logo="https://www.tvchinese.net/uploads/tv/zhejiangtv.jpg" group-title="Izzat IPTV | CCTV & China Province Channel" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",ZHEJIANG TV (MYTV Feed)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8799940a2a97f5eb997753983be48fe5:53c4b68330f10e5507d3c0647703031e
+https://php.946985.filegear-sg.me/mytv265.php?id=ZJTV
+#EXTINF:-1 tvg-id="Shenzen.id" tvg-name="Shenzen TV" tvg-logo="https://gbaike-image.cdn.bcebos.com/9a504fc2d5628535e5dd2c8533b961c6a7efce1bc542/9a504fc2d5628535e5dd2c8533b961c6a7efce1bc542_url?x-bce-process=image/format,f_auto/resize,m_lfit,w_400,limit_1" group-title="Izzat IPTV | CCTV & China Province Channel" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",SHENZEN TV (MYTV Feed)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a265a47191734322dc32596c771887cc:5d19d055e814b3fcc521afe772ecf110
+https://php.946985.filegear-sg.me/mytv265.php?id=SZTV
+
+#EXTINF:-1 group-title="Izzat IPTV | Indian Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://i.postimg.cc/dQk12ncN/438712.png",V Tamil
+https://hlsstream.olidigital.in/vtv/vtv/index.m3u8
+#EXTINF:-1 group-title="Izzat IPTV | Indian Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://i.postimg.cc/h4Tn4YBf/438716.png",V Tamil HD
+https://app.ashokadigital.net/app/89c09acf/index.m3u8
+#EXTINF:-1 group-title="Izzat IPTV | Indian Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://i.postimg.cc/PxJ2Cfch/452997-removebg-preview.png", Silver Sat Media
+https://sanplayout.xyz/live2/silversatmedia/index.m3u8
+
+#EXTINF:-1 tvg-id="PalestineToday.ps@SD" tvg-logo="https://i.imgur.com/BS8XXug.png" group-title="Izzat IPTV | Middle East | Palestine" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" ,Palestine Today
+https://live.paltodaytv.com/paltv/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SCTV.id" tvg-name="" group-title="Izzat IPTV | Vidio" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://i.postimg.cc/P5qgpkWY/427194.png",SCTV (Vidio Feed)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=http://tvratu.my.id/nissa/index.mpd?id=204.drm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+http://tvratu.my.id/nissa/index.mpd?id=204&type=dash
+#EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" group-title="Izzat IPTV | Vidio" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://i.postimg.cc/pdGVvCzk/337233.png", Indosiar (Vidio Feed)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=http://tvratu.my.id/nissa/index.mpd?id=205.drm
+#KODIPROP:inputstream.adaptive.license_key=6a8b65c83036329e7185b9cd8cbdee29:0eb2beb5633f8e35cafab45af3d21de0
+http://tvratu.my.id/nissa/index.mpd?id=205&type=dash
+
+#EXTINF:-1 group-title="Izzat IPTV | TV Daerah" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d9/Riau_TV.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original",Riau TV
+http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="PadangTV.id@SD" group-title="Izzat IPTV | TV Daerah" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://i.imgur.com/EL2BfxY.png",Padang TV (720p) [Not 24/7]
+http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AamarBangla.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Amaar_Bangla.png" group-title="Izzat IPTV | Bangladesh Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Aamar Bangla (720p)
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="fifaworldcup.com" tvg-name="fs1" tvg-logo="https://i.postimg.cc/5t6Mn9v6/496632.png" group-title="Izzat IPTV | World TV | Sports" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",FS2 USA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="Libang libu" tvg-logo="https://i.postimg.cc/t4qRgdn9/MV5BMTMy-Mz-Fi-Nzgt-Yzlm-ZS00OGFi-LWJl-NDgt-NTM1ZDU3MTk4YWY2Xk-Ey-Xk-Fqc-Gc-V1-QL75-UX190-CR0-4-190.jpg" group-title="Izzat IPTV | VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Libang libu (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/d9411dca9cada294aab304f3ad42526a/1/0.m3u8?x=1
+#EXTINF:-1 group-title="Izzat IPTV | VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/06/film-mikael-pemburu-dua-alam-2026-lk21.jpg",Mikael Pemburu Dua Alam (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/f2d8cf6ea2a8a362aec7c99ffa69cedb/2/480.m3u8?x=1
+#EXTINF:-1 group-title="Izzat IPTV | VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-tarung-unforgiven-2026-lk21.jpg",Tarung: Unforgiven (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/2a079e33140384bc5f31a9d3f1dd8c95/1/0.m3u8?x=1
+#EXTINF:-1 group-title="Izzat IPTV | VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/08/film-5-bomoh-2026-lk21.jpg",5 Bomoh (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/1e7c0820ba5d474e883a3146025bea0a/1/0.m3u8?x=1
+#EXTINF:-1 group-title="Izzat IPTV | VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/08/film-malaikat-malam-2026-2-lk21.jpg", Malaikat Malam (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/c6d875655602458abbe4e353e2f5b4f9/2/480.m3u8?x=1
+#EXTINF:-1 group-title="Izzat IPTV | VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/07/film-furious-2026-lk21.jpg",The Furious (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/e8c0fe26202f0c6592faafea25e2ed6c/2/480.m3u8?x=1
+#EXTINF:-1 group-title="Izzat IPTV | VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/07/film-gayong-2-2026-lk21-1.jpg",Gayong 2 (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/ead40f0fcbd6d44b5dae6fa91051d6e0/2/480.m3u8?x=1
+
+#EXTINF:-1 tvg-id="" tvg-name="Insidious: Out of the Further (2026)" tvg-logo="https://i.postimg.cc/1X1s1DZh/Insidious-out-of-the-further-poster.png" group-title="Izzat IPTV | VOD | ENGLISH (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Insidious: Out of the Further (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/c5075c9da7ece213050a95a22ebe3722/1/0.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://pngup.com/UFZs/498318.jpg" group-title="Izzat IPTV | VOD | Animation | English (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Forgotten Island (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/374a285d4ad8f04c8fe8341e7d83331d/1/0.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-shaun-sheep-beast-mossy-bottom-2026-lk21.jpg" group-title="Izzat IPTV | VOD | Animation | English (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Shaun the Sheep: The Beast of Mossy Bottom (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/cb496dad261858101d9af644736e0e83/1/0.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-apocalypse-z-new-world-2026-lk21.jpg" group-title="Izzat IPTV | VOD | English (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Apocalypse Z: New World (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/4d1d57df4b79350383983da60dd057dd/1/0.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-spider-man-brand-new-day-2026-lk21.jpg" group-title="Izzat IPTV | VOD | English (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Spider-Man: Brand New Day (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/169cc2e1d9dbba749e07e8c2aba0db67/1/0.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2022/01/film-hotel-transylvania-transformania-2022-lk21-d21.jpg" group-title="Izzat IPTV | VOD | Animation | English (2022)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Hotel Transylvania: Transformania (2022)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/18fac24fee80e5476fd65454c449aef2/4/480.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-jailer-2-2026-lk21.jpg" group-title="Izzat IPTV | VOD | Tamil Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Jailer 2 (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/f4d1bf0c2a83e172311de09946eddc0d/1/0.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-ranabaali-2026-lk21.jpg" group-title="Izzat IPTV | VOD | Tamil Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Ranabaali (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/5665497ebb522d985b3f45dc3e66d1e8/1/0.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-pradhama-drishtiya-kuttakkar-2026-lk21.jpg" group-title="Izzat IPTV | VOD | Tamil Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Pradhama Drishtiya Kuttakkar (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/d9dbcf424019e2d72c9ae5163474c1e6/1/0.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-dhamaal-4-2026-lk21.jpg" group-title="Izzat IPTV | VOD | Hindi Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhamaal 4 (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/9c6582e47dcf974b09d66c296c89cf01/1/0.m3u8?x=1
+#EXTINF:-1 group-title="Izzat IPTV | VOD | Hindi Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-alpha-2026-lk21.jpg",Alpha (2026)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/8c036b25bb08a027525b0670d925c36c/1/0.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom-2004.jpg" group-title="Izzat IPTV | VOD | Hindi Movies (Latest 2000s-2015s)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom (2004)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/2174a1e23f8c311042ade7592879234f/5/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom-2-2006.jpg" group-title="Izzat IPTV | VOD | Hindi Movies (Latest 2000s-2015s)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom 2 (2006)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/6ecbb7fa231ef41b0ee4f3686549b105/4/480.m3u8?x=1
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom3-2013.jpg" group-title="Izzat IPTV | VOD | Hindi Movies (Latest 2000s-2015s)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom 3 (2013)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/a7d7f5677dac35337c9eaf7f88318ad8/5/480.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2024/01/film-tiger-3-2023-lk21-d21.jpg" group-title="Izzat IPTV | VOD | Hindi Movies (2023)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg", Tiger 3 (2023)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/e1120b1286ddc0906e829610b648f924/4/480.m3u8?x=1
+
+#EXTINF:-1 group-title="Izzat IPTV | VOD | Hindi Movies (2025)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2025/10/film-war-2-2025-lk21.jpg",War 2 (2025)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
+https://stream.playcdn.de/playlist/c89e7ffe69166e225f3c519c5afff9ec/2/480.m3u8?x=1
