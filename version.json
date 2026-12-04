@@ -1,1 +1,1 @@
-{"versionCode": 49, "versionName": "3.12.9", "notes": "Background playback with a Stop button in the notification"}
+{"versionCode": 50, "versionName": "3.13.0", "notes": "Fix DRM key parsing for JWK keys containing + or / (39 more channels)"}
