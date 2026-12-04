@@ -1,1 +1,1 @@
-{"versionCode": 50, "versionName": "3.13.0", "notes": "Fix DRM key parsing for JWK keys containing + or / (39 more channels)"}
+{"versionCode": 51, "versionName": "3.13.1", "notes": "Widevine support: channels with a license server now play"}
