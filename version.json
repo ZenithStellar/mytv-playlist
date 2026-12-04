@@ -1,1 +1,1 @@
-{"versionCode": 47, "versionName": "3.12.7", "notes": "Portal lines limited to 1 connection now pull strictly one at a time"}
+{"versionCode": 48, "versionName": "3.12.8", "notes": "Radio and TV keep playing with the screen off (background playback)"}
