@@ -1,1 +1,1 @@
-{"versionCode": 46, "versionName": "3.12.6", "notes": "More realistic network speed reading"}
+{"versionCode": 47, "versionName": "3.12.7", "notes": "Portal lines limited to 1 connection now pull strictly one at a time"}
