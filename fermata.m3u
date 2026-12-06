@@ -15717,102 +15717,8 @@ http://poseidon.neorpahe.top:8080/3571790698170/613a3d618652/8341
 
 #EXTINF:-1 tvg-id="NHK" group-title="News" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://poster.starhubgo.com/Linear_channels2/812_1920x1080_HTV.png?w=272",399 NHK World Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 group-title="Kids" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/y8RRMtw3/Cartoonito-Logo-2021.jpg",Cartoonito Asia
-http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-#EXTINF:-1 tvg-id="astro487" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" group-title="Sports" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",804 Astro Arena Bola 2 (A)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=62a7b7917aad5123cd4df65c561c7010:b1effa9e51cf38b3ae676bc264937efb
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://mvts.live/zes-arenabola2
-#EXTINF:-1 tvg-id="astro536" group-title="Sports" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",811 Astro Premier League 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f749ab71f227999bfb098f73359aac10:4f15413f7e4767b50c48e19b7f9a2fcc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41WLMm0zq-jWl6DrT7-x4OJDfmek6JnN4sRt9_MH7m6-E=6sXn/dash-wv/jitp-dashisowm/601/default_ott.mpd
-#EXTINF:-1 tvg-id="astro236" group-title="Sports" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/236_144.png",820 beIN SPORTS 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a655189ab5c49eb235308c2b1a9e710:3c4508af348844107f5e026a4fd6b16e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41DXL4WiyDB8RGRe7FcT4IE5BBdL616epkvsMHWBbp6do=IRyN/dash-wv/jitp-linearwm/408/default_ott.mpd
-#EXTINF:-1 tvg-id="astro466" group-title="Sports" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/beINSPORTS2.png",821 beIN SPORTS 2 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=39c175581e237eff9559607eb9b23c10:5102b12aac7756c65dcb46a101d960d3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41UT1cCatOXxiOnOpg7vCnxV2IVTkG_IzuFwG6lfQ2lwo=m7FA/dash-wv/jitp-linearwm/5066/default_ott.mpd
-#EXTINF:-1 tvg-logo="https://cdn.skymedia.co.uk/wp-content/uploads/2020/09/Sky-Sports-F1-2020-logo-250.png" group-title="World TV | Sports Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Sky Sports F1 UK
-https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8|Referer=https://cdn.stmify.com/
-#EXTINF:-1 tvg-id="AlEkhbariya.sa@SD" tvg-logo="https://i.imgur.com/WcRlHQm.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Al Ekhbariya
-https://aloula-redirect.vercel.app/4/playlist.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Al Quran Al Kareem TV
-https://aloula-redirect.vercel.app/7/playlist.m3u8
-#EXTINF:-1 tvg-id="AlRiyadhRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Al Riyadh Radio
-https://aloula-redirect.vercel.app/12/playlist.m3u8
-#EXTINF:-1 tvg-id="AlSaudiya.sa@SD" tvg-logo="https://i.imgur.com/GRQTndk.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Al Saudiya
-https://aloula-redirect.vercel.app/2/playlist.m3u8
-#EXTINF:-1 tvg-id="AlSaudiyaAlaan.sa@SD" tvg-logo="https://i.imgur.com/sEOjApe.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Al Saudiya Alaan
-https://aloula-redirect.vercel.app/17/playlist.m3u8
-#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Al Sunnah Al Nabawiyah TV
-https://aloula-redirect.vercel.app/6/playlist.m3u8
-#EXTINF:-1 tvg-id="AlkhuzamaRadio.sa@SD" tvg-logo="https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkhuzama Radio
-https://aloula-redirect.vercel.app/18/playlist.m3u8
-#EXTINF:-1 tvg-id="DrPalTV.sa@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Dr Pal TV
-https://stream.cisk.tech/drpal/index.m3u8
-#EXTINF:-1 tvg-id="HolyQuranRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Holy Quran Radio
-https://aloula-redirect.vercel.app/13/playlist.m3u8
-#EXTINF:-1 tvg-id="JeddahRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Jeddah Radio
-https://aloula-redirect.vercel.app/15/playlist.m3u8
-#EXTINF:-1 tvg-id="KSASports1.sa@SD" tvg-logo="https://i.imgur.com/ONKNOAp.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",KSA Sports 1
-https://aloula-redirect.vercel.app/9/playlist.m3u8
-#EXTINF:-1 tvg-id="KSASports2.sa@SD" tvg-logo="https://i.imgur.com/v8ULLqg.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",KSA Sports 2
-https://aloula-redirect.vercel.app/10/playlist.m3u8
-#EXTINF:-1 tvg-id="KSASports3.sa@SD" tvg-logo="https://i.imgur.com/BXfCvez.png" group-title="Saudi Arabia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",KSA Sports 3
-https://aloula-redirect.vercel.app/16/playlist.m3u8
-#EXTINF:-1 tvg-id="RitmuTV.kw@SD" tvg-logo="https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10" group-title="Kuwait" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Ritmu TV
-https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="HalaRamallah.ps@SD" tvg-logo="https://i.ibb.co/swP1FDK/halaramallah-logo.png" group-title="Palestine" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" ,Hala Ramallah
-https://halaramallahtv.com:2053/HRamallah-Tv/HalaRamallah/playlist.m3u8
-#EXTINF:-1 tvg-id="KolalnasTV.ps@SD" tvg-logo="https://i.imgur.com/OyMxcRG.png" group-title="Palestine" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Kolalnas TV
-https://htvint.mada.ps/kolalnas/index.m3u8
-#EXTINF:-1 tvg-id="NablusTV.ps@SD" tvg-logo="https://i.imgur.com/GoLhaDK.png" group-title="Palestine" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" ,Nablus TV
-https://htvint.mada.ps/nabluslive/index.m3u8
-#EXTINF:-1 tvg-id="Raya1.ps@SD" tvg-logo="https://www.rayatv.ps/images/logo_tv.png" group-title="Palestine" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" ,Raya 1
-https://htvmada.mada.ps:4443/raya/index.m3u8
-#EXTINF:-1 tvg-id="AlkassFive.qa@SD" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass Five (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass5-p/main.m3u8
-#EXTINF:-1 tvg-id="AlkassFour.qa@SD" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass Four (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass4-p/main.m3u8
-#EXTINF:-1 tvg-id="AlkassOne.qa@SD" tvg-logo="https://i.imgur.com/10mmlha.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass One (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8
-#EXTINF:-1 tvg-id="AlkassSeven.qa@SD" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass Seven (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass7-p/main.m3u8
-#EXTINF:-1 tvg-id="AlkassSHOOF.qa@SD" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass SHOOF (1080p)
-https://liveeu-gcp.alkassdigital.net/shooflive/main.m3u8
-#EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass SHOOF 2 (1080p)
-https://liveeu-gcp.alkassdigital.net/shooflive2/main.m3u8
-#EXTINF:-1 tvg-id="AlkassSix.qa@SD" tvg-logo="https://i.imgur.com/CrPSPSC.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass Six (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass6-p/main.m3u8
-#EXTINF:-1 tvg-id="AlkassThree.qa@SD" tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass Three (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass3-p/main.m3u8
-#EXTINF:-1 tvg-id="AlkassTwo.qa@SD" tvg-logo="https://i.imgur.com/8w61kFX.png" group-title="Qatar" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Alkass Two (1080p)
-https://liveeu-gcp.alkassdigital.net/alkass2-p/main.m3u8
 #EXTINF:-1 group-title="Indian Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/3rBs68V3/359980.png",Raj TV
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
-#EXTINF:-1 group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/lgus/LG-Channels-Showcase-Logo-400x200.png",100 LG Channels Showcase
-https://amg00497-amg00497c4-amgplt0023.playout.now3.amagi.tv/playlist/amg00497-amg00497c4-amgplt0023/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.url=[URL]&ads.ic=[IC]&ads.coppa=[COPPA]&ads.iu=[IU]&ads.idtype=[IDTYPE]&ads.lmt=[LMT]&ads.content_livestream=[CONTENT_LIVESTREAM]&ads.gpp=[GPP]&ads.channel_name=[CHANNEL_NAME]&ads.network_name=[NETWORK_NAME]&ads.gpp_sid=[GPP_SID]&ads.prodq=[PRODQ]&ads.inv_partner_domain=[INV_PARTNER_DOMAIN]&ads.schain=[SCHAIN]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
-#EXTINF:-1 group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://d7xr8zn8daz19.cloudfront.net/LG-Romance-Showcase-Logo-400x200_v2.png",996 LG Channels Romance Showcase
-https://amg00497-amg00497c10-amgplt0023.playout.now3.amagi.tv/playlist/amg00497-amg00497c10-amgplt0023/playlist.m3u8?ads.appname=[APP_NAME]&ads.ifa=[IFA]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.usprivacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.deviceid=[DEVICE_ID]&ads.donotsell=[DNS]&ads.gdprconsent=[GDPR_CONSENT]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.ua=[UA]
-#EXTINF:-1 group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Action_Showcase/LG_Channels_Action_Showcase_Logo_White_400x200.png",997 LG Channels Action Showcase
-https://amg00497-amg00497c30-amgplt0023.playout.now3.amagi.tv/playlist/amg00497-amg00497c30-amgplt0023/playlist.m3u8?ads.devicetype=[DEVICE_TYPE]&ads.gdpr=[GDPR]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.ua=[UA]&ads.devicemodel=[DEVICE_MODEL]&ads.ifa=[IFA]&ads.targetad=[TARGETAD_ALLOWED]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.lat=[LMT]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicemake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.gdprconsent=[GDPR_CONSENT]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.deviceid=[DEVICE_ID]
-#EXTINF:-1 group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/LGshowcasewest/LG-Channels-Showcase-West-Logo-400x200_v2.png",998 LG Channels Showcase West
-https://amg00497-amg00497c40-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00497-amg00497c40-amgplt0023/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=LG Electronics USA Inc
-#EXTINF:-1 group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://medianet.mv/media/channel/214x0-icon.png",Sony Pix HD (SonyLiv Feed)
-https://techandeat.online/sliv/stream.m3u8?id=1000009258|Referer=https://techandeat.online/sliv/
-#EXTINF:-1 group-title="Religion" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://hidayattv.uk/wp-content/uploads/2024/07/HIDAYAT_LOGO_New_Bazsazi1-120x73.png",Hidayat TV
-https://5ea6c12423da2.streamlock.net/hidayat-live/hidayat/playlist.m3u8
 #EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/CCTV-1_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CCTV1
 http://107.150.60.122/live/cctv1hd.m3u8
 #EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/c/ce/CCTV-2_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV2
@@ -15821,120 +15727,12 @@ http://107.150.60.122/live/cctv2hd.m3u8
 http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.namu.wiki/i/Wo8J6-ptBDTqdGyat5vrec4EwHlnTXCvzHW6yrEiRO38AWD4Jd3GWHpeos0UGJYyJ4FFTAv291GQgnwjP8LU_A.svg",CCTV4
 http://107.150.60.122/live/cctv4hd.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/pVQcqwc1/33471.png",CCTV6
-http://107.150.60.122/live/cctv6.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e8109726-9708-48ac-b7ae-68e564aa6843/df1t98l-7301def1-eabe-4ed4-aa50-d8bf68b178b6.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lODEwOTcyNi05NzA4LTQ4YWMtYjdhZS02OGU1NjRhYTY4NDMvZGYxdDk4bC03MzAxZGVmMS1lYWJlLTRlZDQtYWE1MC1kOGJmNjhiMTc4YjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.C656mFhgMNyNxw4AhUnimL_4BgW7ISXQR14LXMgEtXA",CCTV7
-http://107.150.60.122/live/cctv7.m3u8
 #EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/4/49/CCTV-8_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV8
 http://107.150.60.122/live/cctv8.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/1/11/CCTV-9_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV9
-http://107.150.60.122/live/cctv9.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/ecd51263-bb0f-4465-af86-f7ed25e58e70/dew5uvg-4e4dff83-b96a-4578-abb2-f091f562e63e.png/v1/fill/w_452,h_226/cctv_10_logo_by_amazingtoludada3000_dew5uvg-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MjI2IiwicGF0aCI6Ii9mL2VjZDUxMjYzLWJiMGYtNDQ2NS1hZjg2LWY3ZWQyNWU1OGU3MC9kZXc1dXZnLTRlNGRmZjgzLWI5NmEtNDU3OC1hYmIyLWYwOTFmNTYyZTYzZS5wbmciLCJ3aWR0aCI6Ijw9NDUyIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.5bcbFiucym9tFcnVCuvhCzaDh0DZzbmi5XsaXIxvFPU",CCTV10
-http://107.150.60.122/live/cctv10.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/6/66/CCTV_channel_11.svg/250px-CCTV_channel_11.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CCTV11
-http://107.150.60.122/live/cctv11.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.namu.wiki/i/TQuzhQVx38EUjeErYm2DxuzsZYTScHKMQigIhIwJJfoFdvJixxSUGCNI-r-SzTcPLFbPi8Dvbja8CtWzE5xYqQ.svg",CCTV12
-http://107.150.60.122/live/cctv12.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/CCTV-13_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CCTV13
-http://107.150.60.122/live/cctv13.m3u8
 #EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/happy-heroes/images/c/c8/CCTV-14_Logo.png/revision/latest?cb=20201002050804",CCTV14
 http://107.150.60.122/live/cctv14hd.m3u8
 #EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/dc/CCTV_channel_15.svg/250px-CCTV_channel_15.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CCTV15
 http://107.150.60.122/live/cctv15.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://p4.img.cctvpic.com/photoAlbum/page/performance/img/2022/3/21/1647848501711_626.png",CCTV16
-http://107.150.60.122/live/cctv16.m3u8
-#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://dn721904.ca.archive.org/0/items/cctv-17-logo/CCTV-17.png",CCTV17
-http://107.150.60.122/live/cctv17.m3u8
-#EXTINF:-1 tvg-id="ATNBangla.bd@SD" tvg-logo="https://i.imgur.com/K1HmMRz.png" group-title="Bangladesh Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ATN Bangla (720p)
-http://tvsen5.aynascope.net/atnbangla/index.m3u8
-#EXTINF:-1 tvg-id="ATNMusic.bd@SD" tvg-logo="https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic.jpg?x50681" group-title="Bangladesh Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ATN Music (360p)
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="DBCNews.bd@SD" tvg-logo="https://i.imgur.com/Qbt6q4z.png" group-title="Bangladesh Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",DBC News (480p)
-http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
-#EXTINF:-1 tvg-id="GreenTV.bd@SD" tvg-logo="https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg" group-title="Bangladesh Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Green TV (1080p)
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="MaasrangaTV.bd@SD" tvg-logo="https://i.imgur.com/uVZJMed.png" group-title="Bangladesh Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Maasranga TV (720p)
-http://tvsen5.aynascope.net/maasrangatv/index.m3u8
-#EXTINF:-1 tvg-id="RTV.bd@SD" tvg-logo="https://i.imgur.com/yu8ugqt.png" group-title="Bangladesh Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",RTV (Bangladesh) (720p)
-http://tvsen5.aynascope.net/RtvHD/index.m3u8
-#EXTINF:-1 tvg-id="RupashiBanglaTV.bd@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png" group-title="Bangladesh Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Rupashi Bangla TV (720p)
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TSports.bd@SD" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="Bangladesh Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",T Sports (1080p)
-https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
-#EXTINF:-1 tvg-id="astro193" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",109 Astro Ria 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3f726fd5cbbf5944437a4dbfab431b10:376b009796e4ad50ea8f68d796676692
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41P4iS5kTy_IFVQxeDwC3JSZT-8hv-FLWBDjnvq7IwKzg=ZBa1/dash-wv/jitp-linearwm/1004/default_ott.mpd
-#EXTINF:-1 tvg-id="astro316" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png",110 Astro Prima 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b65326aede3edbe81e6fb40317d5310:8412f444ffbe350cf2ece051f9152e90
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41EAXHQQHi3pSOi2Cnhnzsp1-I1CIGFR5SFxdSTIhmqy8=oTnM/dash-wv/jitp-dashisowm/1000/default_ott.mpd
-#EXTINF:-1 tvg-id="astro301" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png",108 Astro Citra 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84bf9ad6848be7db20f9d16823deef10:654f2d25a5bfb27c9e5ae0852584a166
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0377867684 Safari/537.36
-https://linears2-playback.astro.com.my/vsg/416aJ3UFWPo5EgKZOhqKI2NfpM5p5I2dqSDAsgJvZhOs4=bCKs/dash-wv/jitp-dashisowm/2700/default_ott.mpd
-#EXTINF:-1 tvg-id="astro400" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png",113 Astro Aura
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=869c3237d2fae78301a91dbb5a924d10:f5c2312185f9f0c4894b73ce17419d8c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:httpuser-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41faMTv9qENt5BK7913ryyB_VYoa-hz-g_Uzk54bHgnzg=lpjI/dash-wv/jitp-dashisowm/609/default_ott.mpd
-#EXTINF:-1 tvg-id="astro401" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png",112 Astro Rania
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=784c6037e5888e84106e41059fe2b110:8e4200bf5c4d523ff00bfd173d021602
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41fk8HxIrAN-ATlX9p6TEpjfohDjGJttNGOF8puKR4CKY=8hhO/dash-wv/jitp-dashisowm/608/default_ott.mpd
-#EXTINF:-1 tvg-id="astro386" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png",611 Astro Ceria 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b6e60ca0d28e8f97395f07b4e2e53a10:0f0ea6c3543c29d7f513eb886eb74f88
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41UuwOYpcAjBwGogpoktYjJ4wJDj0vf0G4Z1wQb8l-jsM=Ci94/dash-wv/jitp-dashisowm/2606/default_ott.mpd
-#EXTINF:-1 tvg-id="astro486" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroArenaBola_2024.png" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",803 Astro Arena Bola 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=499a8f368064b11cc092b7b013db0710:e151bb81468a8426d6ab12860d314aa3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41ltmZFY9rFyrd4zMxvzdeZYAGbKcPiZiT8OdBcCru824=T2oG/dash-wv/jitp-dashisowm/5099/default_ott.mpd
-#EXTINF:-1 tvg-id="astro487" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroArenaBola2_2024.png" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",804 Astro Arena Bola 2 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=62a7b7917aad5123cd4df65c561c7010:b1effa9e51cf38b3ae676bc264937efb
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/410oSvBtvmhngiEjUrfUgT4AG1d1AqJDg3Ws9VtS58AbM=SZWu/dash-wv/jitp-linearwm/5100/default_ott.mpd
-#EXTINF:-1 tvg-id="astro543" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroGrandstand_2024.png" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",810 Astro Grandstand 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=5be66a6f88efee3d6e30f72a9c58e310:168f3fadfc730ba3dfc932f7c430e27d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41p5A1pZ7IIoLnkqA1LyE8S5TCFJ2pmUbzbsbNr7M7_zI=2wF4/dash-wv/jitp-dashisowm/2701/default_ott.mpd
-#EXTINF:-1 tvg-id="astro536" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png",811 Astro Premier League 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f749ab71f227999bfb098f73359aac10:4f15413f7e4767b50c48e19b7f9a2fcc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41WLMm0zq-jWl6DrT7-x4OJDfmek6JnN4sRt9_MH7m6-E=6sXn/dash-wv/jitp-dashisowm/601/default_ott.mpd
-#EXTINF:-1 tvg-id="astro236" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/236_144.png",820 beIN SPORTS 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a655189ab5c49eb235308c2b1a9e710:3c4508af348844107f5e026a4fd6b16e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41DXL4WiyDB8RGRe7FcT4IE5BBdL616epkvsMHWBbp6do=IRyN/dash-wv/jitp-linearwm/408/default_ott.mpd
-#EXTINF:-1 tvg-id="astro466" group-title="Hot Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/beINSPORTS2.png",821 beIN SPORTS 2 
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=39c175581e237eff9559607eb9b23c10:5102b12aac7756c65dcb46a101d960d3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linears2-playback.astro.com.my/vsg/41UT1cCatOXxiOnOpg7vCnxV2IVTkG_IzuFwG6lfQ2lwo=m7FA/dash-wv/jitp-linearwm/5066/default_ott.mpd
 #EXTINF:-1 tvg-id="auto.kawanua.tv" group-title="TV Daerah" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/cLGPWfj9/35567.png",VTV HD 
 http://202.150.172.59/VTVHD/index.m3u8
 #EXTINF:-1 group-title="TV Daerah" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d7/Channel_Jowo.png", Jowo Channel
@@ -15957,23 +15755,9 @@ https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-211388/playlist.m3u8
 #EXTINF:-1 group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c1/TheJetixLogo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", Jetix PL
 https://183.giatvcdn.com/giatvplayout7/giatv-211388/playlist.m3u8
-#EXTINF:-1 group-title="3BB Thailand" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/ALTV_Logo.png/250px-ALTV_Logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",ALTV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e98456bcbea44b7ad05831387e364ef:3d14fd4f9d3149a79b35a7124fccbd67
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/4/4.mpd
-#EXTINF:-1 group-title="3BB Thailand" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/TPDBng3n/432504.png",JKN18
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=333de6034a1d45fe91c829539caf1149:2710efc048ca44bba4c2b57397989a26
-https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/18/18.mpd
 #EXTINF:-1 group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
-#EXTINF:-1 tvg-id="Trans7.id" tvg-name="" group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://mimipipi22.github.io/logo/nasional/trans7.jpg",TRANS 7
-http://50.7.233.114:8278/Trans7_eko/playlist.m3u8
-#EXTINF:-1 group-title="Philipines" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-id="JeepneyTV.ph" tvg-name="Jeepney TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/15/Jeepney_TV_Logo_2015.svg/250px-Jeepney_TV_Logo_2015.svg.png",Jeepney TV
-http://161.49.17.2:6610/001/2/ch00000090990000001250/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpGbNnk2H5Bi8k4yR%2B9AHGFytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001546&contentid=ch00000000000000001546&videoid=ch00000090990000001250&recommendtype=0&userid=1870820485634&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=6T45HYQ6YE3XXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 group-title="World TV | Sling TV | Entertainment&Variety" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/USA_Network_2020.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", USA Network HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
