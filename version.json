@@ -1,5 +1,5 @@
 {
-  "versionCode": 59,
-  "versionName": "3.13.9",
-  "notes": "PiP stays video-only after a stall reload (no title/controls creeping back)"
+  "versionCode": 60,
+  "versionName": "3.13.10",
+  "notes": "Failure toast now shows the real error code (diagnostic for unplayable channels)"
 }
