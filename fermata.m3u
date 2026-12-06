@@ -770,7 +770,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/138/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/137/default_primary.mpd
 #EXTINF:-1 tvg-id="Best104.my" tvg-name="Best 104 FM" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/best.png",Best 104 FM
-https://stream.rcs.revma.com/h34x4kgg9hhvv
+https://stream.rcs.revma.com/h34x4kgg9hhvv/hls.m3u8
 #EXTINF:-1 tvg-id="Hitz.my" tvg-name="HITZ" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Hitz_v1.png" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",HITZ (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -779,7 +779,7 @@ https://stream.rcs.revma.com/h34x4kgg9hhvv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/121/default_primary.mpd
 #EXTINF:-1 tvg-id="ManisFM.my" tvg-name="Manis FM" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/manis.png",Manis FM
-https://n11.rcs.revma.com/nzgauqq1v7zuv
+https://n11.rcs.revma.com/nzgauqq1v7zuv/hls.m3u8
 #EXTINF:-1 tvg-id="SuriaFM.my" tvg-name="Suria FM" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://i.postimg.cc/cHRznNq4/9063-removebg-preview.png",Suria FM
 https://22283.live.streamtheworld.com/SURIA_FMAAC.aac?dist=triton-widget
 #EXTINF:-1 tvg-id="astro182" group-title="Astro" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroAEC_2024.png",306 Astro AEC (rasmi)
@@ -2903,7 +2903,7 @@ https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/6447d08f2858cb0008b99
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/140/default_primary.mpd
 #EXTINF:-1 tvg-id="EightFM.my" tvg-name="Eight FM" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/8-fm-kuala-lumpur.png",Eight FM
-https://stream-us.rcs.revma.com/qp0xrd9mtd3vv
+https://stream-us.rcs.revma.com/qp0xrd9mtd3vv/hls.m3u8
 #EXTINF:-1 tvg-id="Era.my" tvg-name="ERA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/ERA_v1.png" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",ERA (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -2935,9 +2935,9 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/143/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/125/default_primary.mpd
 #EXTINF:-1 tvg-id="HotFM.my" tvg-name="Hot FM" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/hot.png",Hot FM
-https://stream.rcs.revma.com/drakdf8mtd3vv
+https://stream.rcs.revma.com/drakdf8mtd3vv/hls.m3u8
 #EXTINF:-1 tvg-id="Kool101.my" tvg-name="Kool 101 FM" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/kool-101.png",Kool 101 FM
-https://stream-us.rcs.revma.com/3930238mtd3vv
+https://stream-us.rcs.revma.com/3930238mtd3vv/hls.m3u8
 #EXTINF:-1 tvg-id="Lite.my" tvg-name="LITE" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Lite_v1.png" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",LITE (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -2960,7 +2960,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/132/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/122/default_primary.mpd
 #EXTINF:-1 tvg-id="MolekFM.my" tvg-name="Molek FM" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/molek.png",Molek FM
-https://stream.rcs.revma.com/z56xa78mtd3vv
+https://stream.rcs.revma.com/z56xa78mtd3vv/hls.m3u8
 #EXTINF:-1 tvg-id="MY.my" tvg-name="MY" tvg-logo="http://linear-poster.astro.com.my/prod/logo/MY_v1.png" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",MY (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -3016,7 +3016,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/988_FMAAC.aac
 https://servidor30-2.brlogic.com:7048/live
 
 #EXTINF:-1 radio="true" group-title="Radio Malaysia",Cats FM
-https://stream.rcs.revma.com/51qe53rv0y3vv.m4a
+https://stream.rcs.revma.com/51qe53rv0y3vv/hls.m3u8
 
 #EXTINF:-1 tvg-logo="https://ikimhub.my/frontend/favicon.png" radio="true" group-title="Radio Malaysia",IKIMfm
 https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8
@@ -9166,7 +9166,7 @@ http://andikafm.onlivestreaming.net:1057/stream
 #EXTINF:-1 group-title="TVMU | RADIO INDONESIA",ID | ARB FM JAKARTA
 https://void.idserverhost.com/8018/stream
 #EXTINF:-1 group-title="TVMU | RADIO INDONESIA",ID | Ardan
-https://stream.rcs.revma.com/ugpyzu9n5k3vv
+https://stream.rcs.revma.com/ugpyzu9n5k3vv/hls.m3u8
 #EXTINF:-1 group-title="TVMU | RADIO INDONESIA",ID | AXR Jakarta
 http://provisioning.streamtheworld.com/pls/AXR_JAKARTA.pls
 #EXTINF:-1 group-title="TVMU | RADIO INDONESIA",ID | B 104.6 FM
