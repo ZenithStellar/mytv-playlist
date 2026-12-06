@@ -1,1 +1,5 @@
-{"versionCode": 51, "versionName": "3.13.1", "notes": "Widevine support: channels with a license server now play"}
+{
+  "versionCode": 52,
+  "versionName": "3.13.2",
+  "notes": "TV playback keeps the screen on; radio still plays with the screen off"
+}
