@@ -1,5 +1,5 @@
 {
-  "versionCode": 55,
-  "versionName": "3.13.5",
-  "notes": "PiP video no longer goes black (TextureView surface)"
+  "versionCode": 56,
+  "versionName": "3.13.6",
+  "notes": "Stopped streams auto-reload now (soft stall reload + live ENDED retry)"
 }
