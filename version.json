@@ -1,5 +1,5 @@
 {
-  "versionCode": 57,
-  "versionName": "3.13.7",
-  "notes": "Auto-reload is now silent \u2014 no popups while watching"
+  "versionCode": 58,
+  "versionName": "3.13.8",
+  "notes": "Smarter stream recovery: fail-fast on dead links, targeted retries, auto quality drop on buffering"
 }
