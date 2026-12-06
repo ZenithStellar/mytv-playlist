@@ -1,5 +1,5 @@
 {
-  "versionCode": 58,
-  "versionName": "3.13.8",
-  "notes": "Smarter stream recovery: fail-fast on dead links, targeted retries, auto quality drop on buffering"
+  "versionCode": 59,
+  "versionName": "3.13.9",
+  "notes": "PiP stays video-only after a stall reload (no title/controls creeping back)"
 }
