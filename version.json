@@ -1,5 +1,5 @@
 {
-  "versionCode": 61,
-  "versionName": "3.13.11",
-  "notes": "PIN lock for [P] portal channels (first open asks you to set one)"
+  "versionCode": 62,
+  "versionName": "3.13.12",
+  "notes": "Built-in PIN for [P] channels \u2014 no setup step"
 }
