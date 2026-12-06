@@ -13020,11 +13020,11 @@ https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="PeaceTVBangla.ae@SD" tvg-logo="https://i.imgur.com/1ztVXUi.png" group-title="Bangladesh Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Peace TV Bangla (1080p)
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Libang libu" tvg-logo="https://i.postimg.cc/t4qRgdn9/MV5BMTMy-Mz-Fi-Nzgt-Yzlm-ZS00OGFi-LWJl-NDgt-NTM1ZDU3MTk4YWY2Xk-Ey-Xk-Fqc-Gc-V1-QL75-UX190-CR0-4-190.jpg" group-title="VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Libang libu (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Libang libu" tvg-logo="https://i.postimg.cc/t4qRgdn9/MV5BMTMy-Mz-Fi-Nzgt-Yzlm-ZS00OGFi-LWJl-NDgt-NTM1ZDU3MTk4YWY2Xk-Ey-Xk-Fqc-Gc-V1-QL75-UX190-CR0-4-190.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Libang libu (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/d9411dca9cada294aab304f3ad42526a/1/0.m3u8?x=1
-#EXTINF:-1 tvg-id="" tvg-name="Insidious: Out of the Further (2026)" tvg-logo="https://i.postimg.cc/1X1s1DZh/Insidious-out-of-the-further-poster.png" group-title="VOD | ENGLISH (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Insidious: Out of the Further (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Insidious: Out of the Further (2026)" tvg-logo="https://i.postimg.cc/1X1s1DZh/Insidious-out-of-the-further-poster.png" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Insidious: Out of the Further (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/c5075c9da7ece213050a95a22ebe3722/1/0.m3u8?x=1
@@ -13044,27 +13044,27 @@ https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/per/ch9/hls/r1/ind
 https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Australia Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",NatureTime AU (1080p)
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
-#EXTINF:-1 group-title="VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/06/film-mikael-pemburu-dua-alam-2026-lk21.jpg",Mikael Pemburu Dua Alam (2026)
+#EXTINF:-1 group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/06/film-mikael-pemburu-dua-alam-2026-lk21.jpg",Mikael Pemburu Dua Alam (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/f2d8cf6ea2a8a362aec7c99ffa69cedb/2/480.m3u8?x=1
-#EXTINF:-1 group-title="VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-tarung-unforgiven-2026-lk21.jpg",Tarung: Unforgiven (2026)
+#EXTINF:-1 group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-tarung-unforgiven-2026-lk21.jpg",Tarung: Unforgiven (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/2a079e33140384bc5f31a9d3f1dd8c95/1/0.m3u8?x=1
-#EXTINF:-1 group-title="VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/08/film-5-bomoh-2026-lk21.jpg",5 Bomoh (2026)
+#EXTINF:-1 group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/08/film-5-bomoh-2026-lk21.jpg",5 Bomoh (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/1e7c0820ba5d474e883a3146025bea0a/1/0.m3u8?x=1
-#EXTINF:-1 group-title="VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/08/film-malaikat-malam-2026-2-lk21.jpg", Malaikat Malam (2026)
+#EXTINF:-1 group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/08/film-malaikat-malam-2026-2-lk21.jpg", Malaikat Malam (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/c6d875655602458abbe4e353e2f5b4f9/2/480.m3u8?x=1
-#EXTINF:-1 group-title="VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/07/film-furious-2026-lk21.jpg",The Furious (2026)
+#EXTINF:-1 group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/07/film-furious-2026-lk21.jpg",The Furious (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/e8c0fe26202f0c6592faafea25e2ed6c/2/480.m3u8?x=1
-#EXTINF:-1 group-title="VOD | MALAYSIA (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/07/film-gayong-2-2026-lk21-1.jpg",Gayong 2 (2026)
+#EXTINF:-1 group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/07/film-gayong-2-2026-lk21-1.jpg",Gayong 2 (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/ead40f0fcbd6d44b5dae6fa91051d6e0/2/480.m3u8?x=1
@@ -13089,63 +13089,63 @@ https://techtraveleat.in/stream.m3u8?id=action
 #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 12 Build/KTR982) AppleWebKit/537.36 (KHTML, like Gecko) like Chrome/39.0.2171.93 Safari/537.36
 https://live-pv-ta.amazon.fastly-edge.com/syd-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
-#EXTINF:-1 tvg-logo="https://pngup.com/UFZs/498318.jpg" group-title="VOD | Animation | English (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Forgotten Island (2026)
+#EXTINF:-1 tvg-logo="https://pngup.com/UFZs/498318.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Forgotten Island (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/374a285d4ad8f04c8fe8341e7d83331d/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-shaun-sheep-beast-mossy-bottom-2026-lk21.jpg" group-title="VOD | Animation | English (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Shaun the Sheep: The Beast of Mossy Bottom (2026)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-shaun-sheep-beast-mossy-bottom-2026-lk21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Shaun the Sheep: The Beast of Mossy Bottom (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/cb496dad261858101d9af644736e0e83/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-apocalypse-z-new-world-2026-lk21.jpg" group-title="VOD | English (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Apocalypse Z: New World (2026)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-apocalypse-z-new-world-2026-lk21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Apocalypse Z: New World (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/4d1d57df4b79350383983da60dd057dd/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-spider-man-brand-new-day-2026-lk21.jpg" group-title="VOD | English (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Spider-Man: Brand New Day (2026)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-spider-man-brand-new-day-2026-lk21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Spider-Man: Brand New Day (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/169cc2e1d9dbba749e07e8c2aba0db67/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2022/01/film-hotel-transylvania-transformania-2022-lk21-d21.jpg" group-title="VOD | Animation | English (2022)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Hotel Transylvania: Transformania (2022)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2022/01/film-hotel-transylvania-transformania-2022-lk21-d21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Hotel Transylvania: Transformania (2022)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/18fac24fee80e5476fd65454c449aef2/4/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-jailer-2-2026-lk21.jpg" group-title="VOD | Tamil Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Jailer 2 (2026)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-jailer-2-2026-lk21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Jailer 2 (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/f4d1bf0c2a83e172311de09946eddc0d/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-ranabaali-2026-lk21.jpg" group-title="VOD | Tamil Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Ranabaali (2026)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-ranabaali-2026-lk21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Ranabaali (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/5665497ebb522d985b3f45dc3e66d1e8/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-pradhama-drishtiya-kuttakkar-2026-lk21.jpg" group-title="VOD | Tamil Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Pradhama Drishtiya Kuttakkar (2026)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-pradhama-drishtiya-kuttakkar-2026-lk21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Pradhama Drishtiya Kuttakkar (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/d9dbcf424019e2d72c9ae5163474c1e6/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-dhamaal-4-2026-lk21.jpg" group-title="VOD | Hindi Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhamaal 4 (2026)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-dhamaal-4-2026-lk21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhamaal 4 (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/9c6582e47dcf974b09d66c296c89cf01/1/0.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom-2004.jpg" group-title="VOD | Hindi Movies (Latest 2000s-2015s)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom (2004)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom-2004.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom (2004)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/2174a1e23f8c311042ade7592879234f/5/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom-2-2006.jpg" group-title="VOD | Hindi Movies (Latest 2000s-2015s)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom 2 (2006)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom-2-2006.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom 2 (2006)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/6ecbb7fa231ef41b0ee4f3686549b105/4/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom3-2013.jpg" group-title="VOD | Hindi Movies (Latest 2000s-2015s)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom 3 (2013)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/01/film-dhoom3-2013.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",Dhoom 3 (2013)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/a7d7f5677dac35337c9eaf7f88318ad8/5/480.m3u8?x=1
-#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2024/01/film-tiger-3-2023-lk21-d21.jpg" group-title="VOD | Hindi Movies (2023)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg", Tiger 3 (2023)
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2024/01/film-tiger-3-2023-lk21-d21.jpg" group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg", Tiger 3 (2023)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/e1120b1286ddc0906e829610b648f924/4/480.m3u8?x=1
-#EXTINF:-1 group-title="VOD | Hindi Movies (2025)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2025/10/film-war-2-2025-lk21.jpg",War 2 (2025)
+#EXTINF:-1 group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2025/10/film-war-2-2025-lk21.jpg",War 2 (2025)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/c89e7ffe69166e225f3c519c5afff9ec/2/480.m3u8?x=1
-#EXTINF:-1 group-title="VOD | Hindi Movies (2026)" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-alpha-2026-lk21.jpg",Alpha (2026)
+#EXTINF:-1 group-title="On demand" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-alpha-2026-lk21.jpg",Alpha (2026)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://stream.playcdn.de/"
 https://stream.playcdn.de/playlist/8c036b25bb08a027525b0670d925c36c/1/0.m3u8?x=1
