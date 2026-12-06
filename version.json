@@ -1,5 +1,5 @@
 {
-  "versionCode": 56,
-  "versionName": "3.13.6",
-  "notes": "Stopped streams auto-reload now (soft stall reload + live ENDED retry)"
+  "versionCode": 57,
+  "versionName": "3.13.7",
+  "notes": "Auto-reload is now silent \u2014 no popups while watching"
 }
