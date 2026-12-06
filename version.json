@@ -1,5 +1,5 @@
 {
-  "versionCode": 60,
-  "versionName": "3.13.10",
-  "notes": "Failure toast now shows the real error code (diagnostic for unplayable channels)"
+  "versionCode": 61,
+  "versionName": "3.13.11",
+  "notes": "PIN lock for [P] portal channels (first open asks you to set one)"
 }
