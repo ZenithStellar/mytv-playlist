@@ -1,5 +1,5 @@
 {
-  "versionCode": 52,
-  "versionName": "3.13.2",
-  "notes": "TV playback keeps the screen on; radio still plays with the screen off"
+  "versionCode": 53,
+  "versionName": "3.13.3",
+  "notes": "Auto-open the last channel you were watching"
 }
