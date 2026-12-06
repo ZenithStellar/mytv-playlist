@@ -1,5 +1,5 @@
 {
-  "versionCode": 54,
-  "versionName": "3.13.4",
-  "notes": "Quality picker text is now fully English"
+  "versionCode": 55,
+  "versionName": "3.13.5",
+  "notes": "PiP video no longer goes black (TextureView surface)"
 }
