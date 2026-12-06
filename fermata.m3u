@@ -3005,6 +3005,31 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/133/default_primary.mpd
 #KODIPROP:inputstream.adaptive.license_key=f8366fd866e0ef521268b53446203610:8ac6d3ead461c5c1497ab25a8bd1f619
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/142/default_primary.mpd
+
+#EXTINF:-1 radio="true" group-title="Radio Malaysia",B FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BFMAAC.aac
+
+#EXTINF:-1 tvg-logo="https://www.988.com.my/wp-content/themes/988_web/assets/988-logo.png" radio="true" group-title="Radio Malaysia",988 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/988_FMAAC.aac
+
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Bapakku+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" radio="true" group-title="Radio Malaysia",Bapakku FM
+https://servidor30-2.brlogic.com:7048/live
+
+#EXTINF:-1 radio="true" group-title="Radio Malaysia",Cats FM
+https://stream.rcs.revma.com/51qe53rv0y3vv.m4a
+
+#EXTINF:-1 tvg-logo="https://ikimhub.my/frontend/favicon.png" radio="true" group-title="Radio Malaysia",IKIMfm
+https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8
+
+#EXTINF:-1 tvg-logo="https://zuiai.tv/zb_users/upload/2026/2/2026021770053457_mini.jpg" radio="true" group-title="Radio Malaysia",Red FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RED_FMAAC.aac
+
+#EXTINF:-1 radio="true" group-title="Radio Malaysia",Sabah FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac
+
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/8Nd8meMq2CHdCKYvTf1-P-noukb-7oMFtEAdpwu7mNvrVJHVqDsweS80pwJ2gjxvlA=w240-h480-rw" radio="true" group-title="Radio Malaysia",Terengganu FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/TERENGGANU_FMAAC.aac
+
 #EXTINF:-1 tvg-id="Ch 8"" group-title="Singapore Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://aqfadtv.xyz/logos/Channel8.png",Channel 8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6b1efb9b83f94e589f2be1c27482672b:74c937b533a2ba10e51b90abe159af7b
