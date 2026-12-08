@@ -2912,7 +2912,7 @@ https://stream-us.rcs.revma.com/qp0xrd9mtd3vv/hls.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/118/default_primary.mpd
 #EXTINF:-1 tvg-id="FlyFM.my" tvg-name="Fly FM" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/fly.png",Fly FM
-https://stream.rcs.revma.com/q17aka9mtd3vv/hls.m3u8
+https://stream.rcs.revma.com/q17aka9mtd3vv
 #EXTINF:-1 tvg-id="Gegar.my" tvg-name="GEGAR" tvg-logo="http://linear-poster.astro.com.my/prod/logo/logo_2171_v3.png" group-title="Radio Malaysia" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg",GEGAR (rasmi)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
