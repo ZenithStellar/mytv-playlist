@@ -3030,6 +3030,204 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aa
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/8Nd8meMq2CHdCKYvTf1-P-noukb-7oMFtEAdpwu7mNvrVJHVqDsweS80pwJ2gjxvlA=w240-h480-rw" radio="true" group-title="Radio Malaysia",Terengganu FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/TERENGGANU_FMAAC.aac
 
+#EXTINF:-1 group-title="Radio Malaysia",Jazz Lounge
+http://eu8.fastcast4u.com:5068/;
+
+#EXTINF:-1 group-title="Radio Malaysia",Sinar FM
+https://n08a-eu.rcs.revma.com/azatk0tbv4uvv/8_1ksmof3jo7vso02/playlist.m3u8
+
+#EXTINF:-1 group-title="Radio Malaysia",Gegar Musik FM
+http://167.114.131.90:5316/stream/1/
+
+#EXTINF:-1 group-title="Radio Malaysia",Kelantan FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio Rosak
+https://radiorosak.radioca.st/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",Gemersik FM
+http://gemersikfm.iradio.work:8000/;
+
+#EXTINF:-1 group-title="Radio Malaysia",Dunia Muzik FM
+http://185.109.169.80:8009/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",SkyChatzFM
+http://java.skychatz.org:8080/;stream/1
+
+#EXTINF:-1 group-title="Radio Malaysia",WAI FM IBAN
+http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3
+
+#EXTINF:-1 group-title="Radio Malaysia",Rentak Pelangi Muzik FM
+http://stream.tujuh.my:8006/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",FFM
+http://167.114.131.90:5968/ffm
+
+#EXTINF:-1 group-title="Radio Malaysia",Delima FM
+http://167.114.131.90:5610/;
+
+#EXTINF:-1 group-title="Radio Malaysia",LITE FM Malaysia
+https://stream.rcs.revma.com/bn4ex8sbv4uvv
+
+#EXTINF:-1 group-title="Radio Malaysia",Langkawi FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FM.mp3
+
+#EXTINF:-1 group-title="Radio Malaysia",WAI FM Bidayuh
+http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_BK.mp3
+
+#EXTINF:-1 group-title="Radio Malaysia",Keningau FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/KENINGAU_FM.mp3
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio KPKT
+http://listen.kpkt.gov.my:8000/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",Alam Seni FM
+http://s1.cmesolution.my:6178/stream.mp3
+
+#EXTINF:-1 group-title="Radio Malaysia",Alam MayaFM
+http://192.99.8.192:3142/;
+
+#EXTINF:-1 group-title="Radio Malaysia",Wheelerz Net Radio
+http://167.114.131.90:5448/stream/
+
+#EXTINF:-1 group-title="Radio Malaysia",CITYPlus FM
+https://stream.rcs.revma.com/9ykdmcawe1bwv
+
+#EXTINF:-1 group-title="Radio Malaysia",AFO Radio Chinese
+https://stream.rcs.revma.com/7x3gv2y4bshvv
+
+#EXTINF:-1 group-title="Radio Malaysia",GeGar Muzik FM
+https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1
+
+#EXTINF:-1 group-title="Radio Malaysia",Melody FM
+https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8
+
+#EXTINF:-1 group-title="Radio Malaysia",BIGCOWFM大牛网络电台
+https://a.tunzilla.com/http://onairnow.ddns.net:8000/chinese.mp3
+
+#EXTINF:-1 group-title="Radio Malaysia",Amboi FM
+http://amboifm.iradio.work:8000/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",MIX FM Malaysia
+https://stream.rcs.revma.com/v5pq3htbv4uvv/hls.m3u8
+
+#EXTINF:-1 group-title="Radio Malaysia",AFO Radio English
+https://stream.rcs.revma.com/8150ezy4bshvv
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio Klasik (Klasik Nasional)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIKAAC_SC
+
+#EXTINF:-1 group-title="Radio Malaysia",Sabah Vfm 92.7
+https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac
+
+#EXTINF:-1 group-title="Radio Malaysia",Kool FM
+https://stream.rcs.revma.com/3930238mtd3vv/hls.m3u8
+
+#EXTINF:-1 group-title="Radio Malaysia",THR Gegar
+https://stream.rcs.revma.com/5k0z5ssbv4uvv
+
+#EXTINF:-1 group-title="Radio Malaysia",ERA FM
+https://stream.rcs.revma.com/gs7xxfmbv4uvv
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio Annur
+https://listen.radioannurmainj.my/proxy/radioannur/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",My Kampus Radio
+https://usa10.fastcast4u.com/voicespl
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio ROCFM
+http://cloud.tujuh.my:8000/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",Raaga FM 90's Hits
+https://stream.rcs.revma.com/1ut6qwtbv4uvv/hls.m3u8
+
+#EXTINF:-1 group-title="Radio Malaysia",Syok Classic Rock
+https://stream.rcs.revma.com/fk3507vbv4uvv/hls.m3u8
+
+#EXTINF:-1 group-title="Radio Malaysia",Cyber Station
+http://167.114.131.90/proxy/cyberstation?mp=/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",MACC FM
+https://listen.radioking.com/radio/560261/stream/619850
+
+#EXTINF:-1 group-title="Radio Malaysia",Mix2MaxFm
+https://cast3.my-control-panel.com/proxy/mix2maxfm/live
+
+#EXTINF:-1 group-title="Radio Malaysia",Nasyid FM
+http://stereo.nasyidfm.com:8000/stream.nsv
+
+#EXTINF:-1 group-title="Radio Malaysia",Pine Net
+http://167.114.131.90:5744/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",CeriaFM
+http://ceriafm.iradio.work:8080/stream.nsv
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio Iras FM
+http://167.114.131.90:5300/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",Radio MPSepang
+https://listen.radioking.com/radio/668203/stream/732199
+
+#EXTINF:-1 group-title="Radio Malaysia",Sandakan FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC
+
+#EXTINF:-1 group-title="Radio Malaysia",Jei FM Klang Tamil Radio
+https://usa3.fastcast4u.com/proxy/jeifm?mp=/1
+
+#EXTINF:-1 group-title="Radio Malaysia",BEST FM
+https://n22a-eu.rcs.revma.com/h34x4kgg9hhvv.m4a
+
+#EXTINF:-1 group-title="Radio Malaysia",BINTULU FM
+https://22273.live.streamtheworld.com/BINTULU_FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",KCFM
+http://radio.kcfm.org:8000/stream
+
+#EXTINF:-1 group-title="Radio Malaysia",KEDAH FM
+https://28103.live.streamtheworld.com/KEDAH_FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",KL FM
+https://22273.live.streamtheworld.com/KL_FMAAC.aac
+
+#EXTINF:-1 group-title="Radio Malaysia",KLASIK FM
+https://28103.live.streamtheworld.com/RADIO_KLASIKAAC.aac
+
+#EXTINF:-1 group-title="Radio Malaysia",KUPI KUPI FM SABAH
+https://stream.rcs.revma.com/axht8yawe1bwv/2_18wn0vtfz96i402/playlist.m3u8
+
+#EXTINF:-1 group-title="Radio Malaysia",LABUAN FM
+https://22243.live.streamtheworld.com/LABUAN_FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",LIMBANG FM
+https://22273.live.streamtheworld.com/LIMBANGAAC.aac
+
+#EXTINF:-1 group-title="Radio Malaysia",MY SUARA FM
+http://s9.voscast.com:7670/;stream.mp3
+
+#EXTINF:-1 group-title="Radio Malaysia",NEGERI FM
+https://22273.live.streamtheworld.com/NEGERI_FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",PAHANG FM
+https://28103.live.streamtheworld.com/PAHANG_FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",PERAK FM
+https://22273.live.streamtheworld.com/PERAK_FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",SABAH V FM
+https://28103.live.streamtheworld.com/SABAH_VFMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",SELANGOR FM
+https://22273.live.streamtheworld.com/SELANGOR_FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",SRI AMAN FM
+https://22253.live.streamtheworld.com/SRIAMAN_FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",RIA 89.7 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FMAAC
+
+#EXTINF:-1 group-title="Radio Malaysia",WARNA 94.2 FM
+https://22403.live.streamtheworld.com/WARNA942FM_PREM
+
 #EXTINF:-1 tvg-id="Ch 8"" group-title="Singapore Digital" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://aqfadtv.xyz/logos/Channel8.png",Channel 8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6b1efb9b83f94e589f2be1c27482672b:74c937b533a2ba10e51b90abe159af7b
@@ -13305,7 +13503,6 @@ http://202.150.161.212:5000/live/channel38/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo-versi/refs/heads/queen/moji.png" group-title="TRV",MOJI (trv)
 http://202.150.161.212:5000/live/channel39/playlist.m3u8
 
-
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 
@@ -13346,6 +13543,12 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h313/S1/mnf.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://mimipipi22.github.io/logo/nasional/jowotv.jpg" group-title="INDONESIA",CHANNEL JOWO (dns)
 https://op-flashcon-digdayahd-1.dens.tv/h/h208/index.m3u8
+
+#EXTINF:-1 group-title="INDONESIA",DUTA TV
+https://dutatv.siar.us/dutatv/live/playlist.m3u8
+
+#EXTINF:-1 group-title="INDONESIA",METRO GLOBE NETWORK
+https://edge.medcom.id/live-edge/smil:mgnch.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="Dens TV" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1701335417_tvchannels_v1.jpg", DensKnowledge
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -13388,6 +13591,15 @@ https://cuwf8jayq1.tenbytecdn.com/live/freemovies/abr/freemovies_1080p/chunks.m3
 
 #EXTINF:-1 tvg-id="108" group-title="Malaysia" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://e7.pngegg.com/pngimages/130/418/png-clipart-8tv-malaysia-media-prima-television-tv3-bulan-sabit-purple-television.png",8TV Malaysia
 https://unifi-live05.secureswiftcontent.com/UnifiHD/live08.mpd
+
+#EXTINF:-1 group-title="Malaysia",TV6
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/playlist.m3u8?id=6
+
+#EXTINF:-1 group-title="Malaysia",DEWAN NEGARA
+https://d25tgymtnqzu8s.cloudfront.net/smil:negara/playlist.m3u8?id=8
+
+#EXTINF:-1 group-title="Malaysia",DEWAN RAKYAT
+https://d25tgymtnqzu8s.cloudfront.net/smil:rakyat/playlist.m3u8?id=7
 
 #EXTINF:-1 tvg-logo="https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/5.png" group-title="THAILAND",CH5 HD
 https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8
@@ -14741,7 +14953,6 @@ http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_golf_health|User-Ag
 #EXTINF:-1 tvg-logo="https://i.imgur.com/862RVQD.jpeg" tvg-id="itzplay.id" group-title="Sports", Philippines  ▎SPOTV 2
 https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd
 
-
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CWHiHii.jpeg" tvg-id="itzplay.id" group-title="Sports", Russia  ▎Мир баскетбола
@@ -14836,6 +15047,9 @@ https://live4dai.antenaplay.ro/live2_sdi09/live2_sdi09_600k.m3u8
 
 #EXTINF:-1 tvg-id="DeporTV.ar@SD" tvg-logo="https://i.imgur.com/THk9ARS.png" group-title="Sports",DeporTV (1080p)
 http://158.172.155.130:8000/play/a09y/index.m3u8
+
+#EXTINF:-1 group-title="Sports",M LIVE 1
+https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
 
 #EXTINF:-1 tvg-id="3ABNKids.us@SD" tvg-logo="https://i.imgur.com/z3npqO1.png" group-title="Kids",3ABN Kids
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
@@ -15115,7 +15329,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/ikqumnhhew/out/v
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fb/ScreenPix_logo_2019.svg/revision/latest/scale-to-width-down/1000?cb=20251020172606" group-title="⭐MOVIES⭐",SCREENPIX (NITRO)
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/9lvpst0mpb/out/v1/ba33b946c96e4a60886e2d91156398cd/cenc.mpd
 
-
 #======================================================== CINEMAX ====================================================================
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
@@ -15139,7 +15352,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/bw5g1vx3k9/out/v
 
 #EXTINF:-1 tvg-id="Amazon.US.SundanceTV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/SundanceTV_2022.svg/revision/latest?cb=20220702145243" group-title="⭐MOVIES⭐",SUNDANCE TV (NITRO)
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/a2x5qulu66/out/v1/b7749a4e6d41479ca533f4d7c01d7675/cenc.mpd
-
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
 
