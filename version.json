@@ -1,5 +1,5 @@
 {
-  "versionCode": 77,
-  "versionName": "3.16.3",
-  "notes": "Fixed playlist index corruption on delete: removing a playlist now re-maps the ticked selection and the active pointer, so ticking another source loads that source instead of merging the wrong ones. Playback stops cleanly before a list swap, which fixes the player closing on load."
+  "versionCode": 78,
+  "versionName": "3.16.4",
+  "notes": "Playlist and stream URLs carrying credentials (https://user:pass@host/...) now work. Java drops the userinfo from a URL, which caused a 401; the credentials are now sent as a Basic Authorization header for both the playlist fetch and playback."
 }
