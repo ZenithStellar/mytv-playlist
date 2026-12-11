@@ -1,5 +1,5 @@
 {
-  "versionCode": 71,
-  "versionName": "3.15.4",
-  "notes": "User-Agent picker is now a grouped, scrollable list with 30 presets: OTT Navigator (Android 9-15, spaced/unspaced/bare) and OTT Player (Android 9-15, no-hash, bare). Active agent is ticked."
+  "versionCode": 72,
+  "versionName": "3.15.5",
+  "notes": "Default User-Agent is now OTT Navigator/1.7.5.2. Your own pick in Settings is still stored and overrides it. The Settings row shows a friendly preset name instead of the raw agent string."
 }
