@@ -1,5 +1,5 @@
 {
-  "versionCode": 85,
-  "versionName": "3.18.2",
-  "notes": "Add source is now a proper page with two described cards (M3U link / Xtream account) instead of a plain list dialog. Paste from clipboard button added to both forms."
+  "versionCode": 86,
+  "versionName": "3.18.3",
+  "notes": "Pinned categories (Radio, Xtro, Sport, Movie, News, Malaysia) now apply only to the default fermata playlist. Any other source keeps the groups its provider ships with, including Xtream live categories."
 }
