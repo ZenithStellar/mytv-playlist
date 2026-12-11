@@ -1,5 +1,5 @@
 {
-  "versionCode": 70,
-  "versionName": "3.15.3",
-  "notes": "Update download now pulls the current APK through the GitHub Contents API instead of the CDN, so an update no longer reinstalls the previous build. Added 10 OTT Navigator user-agent presets (Android 9-15, spaced and unspaced variants)."
+  "versionCode": 71,
+  "versionName": "3.15.4",
+  "notes": "User-Agent picker is now a grouped, scrollable list with 30 presets: OTT Navigator (Android 9-15, spaced/unspaced/bare) and OTT Player (Android 9-15, no-hash, bare). Active agent is ticked."
 }
