@@ -1,5 +1,5 @@
 {
-  "versionCode": 87,
-  "versionName": "3.18.4",
-  "notes": "User-agent format corrected: OTT Navigator emits \"Linux; Android\" with a space (confirmed from the 1.7.5.1 APK template). Added four spaced presets and made the spaced variant the default."
+  "versionCode": 88,
+  "versionName": "3.19.0",
+  "notes": "PIN gate redesigned as a full page: shield header, the channel being opened, six auto-advancing digit boxes with backspace navigation, inline error state, and a clear Unlock action."
 }
