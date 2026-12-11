@@ -1,5 +1,5 @@
 {
-  "versionCode": 83,
-  "versionName": "3.18.0",
-  "notes": "Xtream Codes support: Add source now offers an M3U link or an Xtream account (server, username, password). The login is verified before saving, and the channel list is built from the Xtream player API with live categories as groups."
+  "versionCode": 85,
+  "versionName": "3.18.2",
+  "notes": "Add source is now a proper page with two described cards (M3U link / Xtream account) instead of a plain list dialog. Paste from clipboard button added to both forms."
 }
