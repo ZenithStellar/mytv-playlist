@@ -1,5 +1,5 @@
 {
-  "versionCode": 75,
-  "versionName": "3.16.1",
-  "notes": "No MERGE toggle: every playlist row has a checkbox. Tick one and LOAD opens it; tick two or more and LOAD merges them into a single channel list, with duplicate streams dropped."
+  "versionCode": 76,
+  "versionName": "3.16.2",
+  "notes": "New Emperor TV user-agent preset (EmperorTV/1.0 CloudStream-compatible), grouped under EMPEROR in the picker."
 }
