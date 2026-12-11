@@ -1,5 +1,5 @@
 {
-  "versionCode": 66,
-  "versionName": "3.14.1",
-  "notes": "Settings page redesigned (clean header, version chip, unified action rows). Update download now cache-busted so it always fetches the newest APK."
+  "versionCode": 67,
+  "versionName": "3.15.0",
+  "notes": "Playlists moved to their own full-height page. Settings is now a compact menu with a version chip. Delete now asks for confirmation."
 }
