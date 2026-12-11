@@ -1,5 +1,5 @@
 {
-  "versionCode": 72,
-  "versionName": "3.15.5",
-  "notes": "Default User-Agent is now OTT Navigator/1.7.5.2. Your own pick in Settings is still stored and overrides it. The Settings row shows a friendly preset name instead of the raw agent string."
+  "versionCode": 73,
+  "versionName": "3.15.6",
+  "notes": "Changelog is back: the update popup shows once per new version, and a new \"What's new\" row in Settings lets you read the release notes any time."
 }
