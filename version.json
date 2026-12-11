@@ -1,5 +1,5 @@
 {
-  "versionCode": 81,
-  "versionName": "3.17.0",
-  "notes": "New About page: app name, version and build, the creator, and a full disclaimer stating the player ships with no content and no playlist belongs to the app."
+  "versionCode": 82,
+  "versionName": "3.17.1",
+  "notes": "Settings cleanup: removed the redundant LOAD ACTIVE PLAYLIST button (loading lives on the Playlists page), and dropped the package name and second credit line from About."
 }
