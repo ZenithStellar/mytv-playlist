@@ -1,5 +1,5 @@
 {
-  "versionCode": 86,
-  "versionName": "3.18.3",
-  "notes": "Pinned categories (Radio, Xtro, Sport, Movie, News, Malaysia) now apply only to the default fermata playlist. Any other source keeps the groups its provider ships with, including Xtream live categories."
+  "versionCode": 87,
+  "versionName": "3.18.4",
+  "notes": "User-agent format corrected: OTT Navigator emits \"Linux; Android\" with a space (confirmed from the 1.7.5.1 APK template). Added four spaced presets and made the spaced variant the default."
 }
