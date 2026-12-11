@@ -1,5 +1,5 @@
 {
-  "versionCode": 79,
-  "versionName": "3.16.5",
-  "notes": "Added OTT Navigator 1.7.5.1 user-agent presets (Android 9 and 11, with the real installation hashes seen in the wild, plus a bare variant)."
+  "versionCode": 80,
+  "versionName": "3.16.6",
+  "notes": "User-agent presets cleaned up: every OTT Navigator entry now uses a hash verified on that exact version. The 1.7.5.2 presets were removed because no real 1.7.5.2 installation hash could be observed; default is now 1.7.5.1 (ckfq9k)."
 }
