@@ -1,5 +1,5 @@
 {
-  "versionCode": 76,
-  "versionName": "3.16.2",
-  "notes": "New Emperor TV user-agent preset (EmperorTV/1.0 CloudStream-compatible), grouped under EMPEROR in the picker."
+  "versionCode": 77,
+  "versionName": "3.16.3",
+  "notes": "Fixed playlist index corruption on delete: removing a playlist now re-maps the ticked selection and the active pointer, so ticking another source loads that source instead of merging the wrong ones. Playback stops cleanly before a list swap, which fixes the player closing on load."
 }
