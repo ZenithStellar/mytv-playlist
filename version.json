@@ -1,5 +1,5 @@
 {
-  "versionCode": 68,
-  "versionName": "3.15.1",
-  "notes": "Add/Edit playlist form redesigned: labelled field, live URL validation with host preview, duplicate warning, and clear Cancel/Save actions."
+  "versionCode": 69,
+  "versionName": "3.15.2",
+  "notes": "Update nag fixed: the startup check only shows the banner (no modal popup), and dismissing it remembers the version. Added OTT Navigator 1.7.5.2 user-agent presets."
 }
