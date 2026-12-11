@@ -1,5 +1,5 @@
 {
-  "versionCode": 65,
-  "versionName": "3.14.0",
-  "notes": "Redesigned settings page: clean header with version chip, unified action rows (add playlist, backup & restore, user agent, check for update), developer credit footer"
+  "versionCode": 66,
+  "versionName": "3.14.1",
+  "notes": "Settings page redesigned (clean header, version chip, unified action rows). Update download now cache-busted so it always fetches the newest APK."
 }
