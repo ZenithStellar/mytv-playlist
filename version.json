@@ -1,5 +1,5 @@
 {
-  "versionCode": 64,
-  "versionName": "3.13.14",
-  "notes": "User-Agent: senarai pilihan siap (TV/phone presets) + Custom kekal"
+  "versionCode": 65,
+  "versionName": "3.14.0",
+  "notes": "Redesigned settings page: clean header with version chip, unified action rows (add playlist, backup & restore, user agent, check for update), developer credit footer"
 }
