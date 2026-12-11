@@ -1,5 +1,5 @@
 {
-  "versionCode": 80,
-  "versionName": "3.16.6",
-  "notes": "User-agent presets cleaned up: every OTT Navigator entry now uses a hash verified on that exact version. The 1.7.5.2 presets were removed because no real 1.7.5.2 installation hash could be observed; default is now 1.7.5.1 (ckfq9k)."
+  "versionCode": 81,
+  "versionName": "3.17.0",
+  "notes": "New About page: app name, version and build, the creator, and a full disclaimer stating the player ships with no content and no playlist belongs to the app."
 }
