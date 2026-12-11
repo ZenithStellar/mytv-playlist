@@ -1,5 +1,5 @@
 {
-  "versionCode": 73,
-  "versionName": "3.15.6",
-  "notes": "Changelog is back: the update popup shows once per new version, and a new \"What's new\" row in Settings lets you read the release notes any time."
+  "versionCode": 74,
+  "versionName": "3.16.0",
+  "notes": "Merge playlists: tap MERGE on the Playlists page to tick several sources and load them into one combined channel list. Duplicate streams are dropped automatically. Single-source mode is unchanged."
 }
