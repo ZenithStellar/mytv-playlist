@@ -1,5 +1,5 @@
 {
-  "versionCode": 63,
-  "versionName": "3.13.13",
-  "notes": "PIN asked once per session; [P] re-locks when the app goes to background"
+  "versionCode": 64,
+  "versionName": "3.13.14",
+  "notes": "User-Agent: senarai pilihan siap (TV/phone presets) + Custom kekal"
 }
