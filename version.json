@@ -1,6 +1,6 @@
 {
-  "versionCode": 99,
-  "versionName": "3.24.6",
+  "versionCode": 100,
+  "versionName": "3.24.7",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed the speed measurement used by the per-channel profiles. It was keyed by the redirect target instead of the channel URL, so most channels never recorded a speed and stayed on the default buffer. Also fixed a wrong connect time when a channel was retried."
+  "notes": "Slower channels now start instead of hanging. The connection probe was re-opening the stream three times on any channel below ~260 kbps, adding seconds of delay; it now only re-rolls when nothing arrives at all. Channel speeds are also measured correctly for fast DASH streams."
 }
