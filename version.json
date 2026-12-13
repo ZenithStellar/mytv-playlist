@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "3.24.12",
+  "versionCode": 106,
+  "versionName": "3.24.13",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Raw .ts channels should now continue smoothly across a reconnect instead of jumping back. The overlap detection was giving up before it could reach new content."
+  "notes": "Fixed a channel that could sit on the loading screen forever when the provider kept returning an empty response. It now retries a few times and then moves on instead of looping."
 }
