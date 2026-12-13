@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "3.26.1",
+  "versionCode": 113,
+  "versionName": "3.27.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Control icons now sit properly centred in their buttons, and all of them are the same visual size."
+  "notes": "Diagnostics now share as a .txt file instead of a message, so long logs arrive complete and are not cut off."
 }
