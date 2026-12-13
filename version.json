@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "3.21.0",
+  "versionCode": 91,
+  "versionName": "3.22.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Stream TS/progressive sekarang sambung berterusan - tak lagi restart dari awal bila satu chunk habis."
+  "notes": "Channel TS yang ulang dari awal (Ceria Feed 2 dsb) kini sambung berterusan - bahagian yang bertindih dibuang automatik."
 }
