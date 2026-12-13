@@ -1,6 +1,6 @@
 {
-  "versionCode": 93,
-  "versionName": "3.24.0",
+  "versionCode": 94,
+  "versionName": "3.24.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "New Diagnostics page in Settings: copy the playback log (channel opens, buffer profile, stalls, errors) and paste it when reporting a problem."
+  "notes": "Fixed the per-channel buffer profiles. Throughput was measured from the wrong value, so every channel looked slow and got the heaviest buffer. Fast channels now start in ~1.2s again. Diagnostics also stops counting the initial load as a stall."
 }
