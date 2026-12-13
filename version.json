@@ -1,6 +1,6 @@
 {
-  "versionCode": 94,
-  "versionName": "3.24.1",
+  "versionCode": 95,
+  "versionName": "3.24.2",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed the per-channel buffer profiles. Throughput was measured from the wrong value, so every channel looked slow and got the heaviest buffer. Fast channels now start in ~1.2s again. Diagnostics also stops counting the initial load as a stall."
+  "notes": "Per-channel profiles now measure raw .ts channels too. Previously only HLS/DASH streams could be measured, so every raw channel stayed on the default profile. The fast profile also requires two clean opens before it kicks in."
 }
