@@ -1,6 +1,6 @@
 {
-  "versionCode": 100,
-  "versionName": "3.24.7",
+  "versionCode": 101,
+  "versionName": "3.24.8",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Slower channels now start instead of hanging. The connection probe was re-opening the stream three times on any channel below ~260 kbps, adding seconds of delay; it now only re-rolls when nothing arrives at all. Channel speeds are also measured correctly for fast DASH streams."
+  "notes": "Fixed raw .ts channels hanging on the loading screen. Switching between channels could leave a stale timestamp baseline, which made the player discard every packet and never start. It now resets per channel and gives up trimming after a bounded number of attempts."
 }
