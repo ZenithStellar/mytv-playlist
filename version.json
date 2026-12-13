@@ -1,6 +1,6 @@
 {
-  "versionCode": 91,
-  "versionName": "3.22.0",
+  "versionCode": 92,
+  "versionName": "3.23.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Channel TS yang ulang dari awal (Ceria Feed 2 dsb) kini sambung berterusan - bahagian yang bertindih dibuang automatik."
+  "notes": "Setiap channel belajar sendiri: channel laju mula cepat, channel lembab dapat buffer besar. Tak lagi satu setting untuk semua."
 }
