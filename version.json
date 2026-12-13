@@ -1,6 +1,6 @@
 {
-  "versionCode": 98,
-  "versionName": "3.24.5",
+  "versionCode": 99,
+  "versionName": "3.24.6",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed a crash on DRM-protected channels (TV3, TV2 and other Astro feeds). The decryptor could throw an array-bounds error mid-stream and leave the channel broken; it now recovers on its own."
+  "notes": "Fixed the speed measurement used by the per-channel profiles. It was keyed by the redirect target instead of the channel URL, so most channels never recorded a speed and stayed on the default buffer. Also fixed a wrong connect time when a channel was retried."
 }
