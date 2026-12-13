@@ -1,6 +1,6 @@
 {
-  "versionCode": 102,
-  "versionName": "3.24.9",
+  "versionCode": 103,
+  "versionName": "3.24.10",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Buffer profiles now go by what you actually experience - how long a channel takes to appear and whether it stuttered - instead of a speed reading that was wildly inaccurate. Profiles stop flip-flopping between opens."
+  "notes": "Fixed channels that failed with a connection error when the provider redirects through a login server (Chithiram TV and other bheem.tv feeds). The sign-in cookie issued on the first redirect was not being sent on the next hop."
 }
