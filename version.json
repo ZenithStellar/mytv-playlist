@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "3.24.10",
+  "versionCode": 104,
+  "versionName": "3.24.11",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed channels that failed with a connection error when the provider redirects through a login server (Chithiram TV and other bheem.tv feeds). The sign-in cookie issued on the first redirect was not being sent on the next hop."
+  "notes": "Fixed a crash on raw .ts channels during a reconnect. The stream could stop with a generic error instead of recovering."
 }
