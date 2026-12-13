@@ -1,6 +1,6 @@
 {
-  "versionCode": 108,
-  "versionName": "3.25.0",
+  "versionCode": 109,
+  "versionName": "3.25.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Portal channels now tell you WHY they fail: account expired, or the single connection slot is already in use by another device. Instead of a generic error you get a clear message, and the app checks without using up a slot."
+  "notes": "The channel PIN is now asked once when you open the app, and stays unlocked while you use it. Before, it re-locked every time you left the app - even for a second."
 }
