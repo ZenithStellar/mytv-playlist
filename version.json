@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "3.25.2",
+  "versionCode": 111,
+  "versionName": "3.26.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "DASH channels now open correctly. A playlist tag was being misread, so some channels were treated as plain video and failed to load."
+  "notes": "The player controls have been redrawn with crisp vector icons, so every button looks the same on every device. Cleaner tiles, proper picture-in-picture and fullscreen symbols."
 }
