@@ -1,6 +1,6 @@
 {
-  "versionCode": 109,
-  "versionName": "3.25.1",
+  "versionCode": 110,
+  "versionName": "3.25.2",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "The channel PIN is now asked once when you open the app, and stays unlocked while you use it. Before, it re-locked every time you left the app - even for a second."
+  "notes": "DASH channels now open correctly. A playlist tag was being misread, so some channels were treated as plain video and failed to load."
 }
