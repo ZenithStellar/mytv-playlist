@@ -1,5 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "3.19.0",
-  "notes": "PIN gate redesigned as a full page: shield header, the channel being opened, six auto-advancing digit boxes with backspace navigation, inline error state, and a clear Unlock action."
+  "versionCode": 89,
+  "versionName": "3.20.0",
+  "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
+  "notes": "Kestabilan playback: buffer cushion lebih besar, tiada blink, watchdog tak buang buffer."
 }
