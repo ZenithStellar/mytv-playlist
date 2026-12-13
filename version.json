@@ -1,6 +1,6 @@
 {
-  "versionCode": 106,
-  "versionName": "3.24.13",
+  "versionCode": 107,
+  "versionName": "3.24.14",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed a channel that could sit on the loading screen forever when the provider kept returning an empty response. It now retries a few times and then moves on instead of looping."
+  "notes": "Fixed a channel that looped on the loading screen when the provider returned a tiny unusable response each time. It now gives up quickly and moves on."
 }
