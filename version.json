@@ -1,6 +1,6 @@
 {
-  "versionCode": 92,
-  "versionName": "3.23.0",
+  "versionCode": 93,
+  "versionName": "3.24.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Per-channel buffering: every channel now learns its own connect time, fill speed and stall history. Fast channels start in ~1.2s, problem channels get a 6s start / 12s rebuffer cushion. No more one-size-fits-all."
+  "notes": "New Diagnostics page in Settings: copy the playback log (channel opens, buffer profile, stalls, errors) and paste it when reporting a problem."
 }
