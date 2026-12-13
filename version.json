@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "3.24.14",
+  "versionCode": 108,
+  "versionName": "3.25.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed a channel that looped on the loading screen when the provider returned a tiny unusable response each time. It now gives up quickly and moves on."
+  "notes": "Portal channels now tell you WHY they fail: account expired, or the single connection slot is already in use by another device. Instead of a generic error you get a clear message, and the app checks without using up a slot."
 }
