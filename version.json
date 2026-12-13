@@ -1,6 +1,6 @@
 {
-  "versionCode": 111,
-  "versionName": "3.26.0",
+  "versionCode": 112,
+  "versionName": "3.26.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "The player controls have been redrawn with crisp vector icons, so every button looks the same on every device. Cleaner tiles, proper picture-in-picture and fullscreen symbols."
+  "notes": "Control icons now sit properly centred in their buttons, and all of them are the same visual size."
 }
