@@ -1,6 +1,6 @@
 {
-  "versionCode": 95,
-  "versionName": "3.24.2",
+  "versionCode": 96,
+  "versionName": "3.24.3",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Per-channel profiles now measure raw .ts channels too. Previously only HLS/DASH streams could be measured, so every raw channel stayed on the default profile. The fast profile also requires two clean opens before it kicks in."
+  "notes": "Fixed channels that opened and buffered forever without ever starting (Astro Ria Feed 2 and similar raw .ts feeds). The data source returned a zero-length read once a chunk was consumed, which stalls the player indefinitely. Diagnostics now also logs network reconnects."
 }
