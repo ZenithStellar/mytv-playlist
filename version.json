@@ -1,6 +1,6 @@
 {
-  "versionCode": 101,
-  "versionName": "3.24.8",
+  "versionCode": 102,
+  "versionName": "3.24.9",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed raw .ts channels hanging on the loading screen. Switching between channels could leave a stale timestamp baseline, which made the player discard every packet and never start. It now resets per channel and gives up trimming after a bounded number of attempts."
+  "notes": "Buffer profiles now go by what you actually experience - how long a channel takes to appear and whether it stuttered - instead of a speed reading that was wildly inaccurate. Profiles stop flip-flopping between opens."
 }
