@@ -1,6 +1,6 @@
 {
-  "versionCode": 104,
-  "versionName": "3.24.11",
+  "versionCode": 105,
+  "versionName": "3.24.12",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed a crash on raw .ts channels during a reconnect. The stream could stop with a generic error instead of recovering."
+  "notes": "Raw .ts channels should now continue smoothly across a reconnect instead of jumping back. The overlap detection was giving up before it could reach new content."
 }
