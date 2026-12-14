@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "3.27.3",
+  "versionCode": 117,
+  "versionName": "3.27.4",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: a channel that never started (radio streams that open but send no data) stayed on initial buffering forever. It is now failed after 25 seconds so the app retries or moves on.",
-  "apkMd5": "fec49ccaa5e4af41d49d2dcceeb5c974"
+  "notes": "Improved: a channel that is loading but slow is no longer failed at 25 seconds. It keeps its extra time (up to about a minute) while data is coming in, and only a channel that sends nothing is dropped.",
+  "apkMd5": "031c8a0cfa165b746e084094832e22f1"
 }
