@@ -1,7 +1,7 @@
 {
-  "versionCode": 121,
-  "versionName": "3.27.8",
+  "versionCode": 122,
+  "versionName": "3.27.9",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: the non-TS notice was logged for every media segment, flooding the diagnostics page. It is now written once per channel, and only for the streams where it changes behaviour.",
-  "apkMd5": "490647adbb230ce0a3bddf5aff38c7f7"
+  "notes": "Fixed: a live channel that fell behind the live window failed with behind-live-window and stayed broken. It now jumps to the live edge and continues. The buffer readout no longer shows negative seconds.",
+  "apkMd5": "bbaeebc1f12e9388b3d9c0ddd5d0acd6"
 }
