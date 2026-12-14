@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "3.27.2",
+  "versionCode": 116,
+  "versionName": "3.27.3",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: the channel list could show two channels as playing at once. The list now repaints as soon as the active channel changes, so only the real one is highlighted.",
-  "apkMd5": "86c2c41b7af74f748c4712eefd1d1a4c"
+  "notes": "Fixed: a channel that never started (radio streams that open but send no data) stayed on initial buffering forever. It is now failed after 25 seconds so the app retries or moves on.",
+  "apkMd5": "fec49ccaa5e4af41d49d2dcceeb5c974"
 }
