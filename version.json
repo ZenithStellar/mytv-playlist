@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "3.27.1",
+  "versionCode": 115,
+  "versionName": "3.27.2",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: a damaged video segment could freeze a channel for ~40 seconds. The player now rebuilds itself instead of re-reading the same bad data, then skips the source if it keeps failing.",
-  "apkMd5": "bbb90bb4164c26d7acad921cbbd388a0"
+  "notes": "Fixed: the channel list could show two channels as playing at once. The list now repaints as soon as the active channel changes, so only the real one is highlighted.",
+  "apkMd5": "86c2c41b7af74f748c4712eefd1d1a4c"
 }
