@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "3.27.9",
+  "versionCode": 123,
+  "versionName": "3.28.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: a live channel that fell behind the live window failed with behind-live-window and stayed broken. It now jumps to the live edge and continues. The buffer readout no longer shows negative seconds.",
-  "apkMd5": "bbaeebc1f12e9388b3d9c0ddd5d0acd6"
+  "notes": "Changed: a channel that had problems in the past is no longer punished forever. Its old error counts now halve every fourth successful open, so a station that was fixed returns to a quicker start.",
+  "apkMd5": "a8aa6afd094f11660f759e96db357c91"
 }
