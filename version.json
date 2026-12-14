@@ -1,6 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "3.27.0",
+  "versionCode": 114,
+  "versionName": "3.27.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Diagnostics now share as a .txt file instead of a message, so long logs arrive complete and are not cut off."
+  "notes": "Fixed: a damaged video segment could freeze a channel for ~40 seconds. The player now rebuilds itself instead of re-reading the same bad data, then skips the source if it keeps failing.",
+  "apkMd5": "bbb90bb4164c26d7acad921cbbd388a0"
 }
