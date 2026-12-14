@@ -1,7 +1,7 @@
 {
-  "versionCode": 118,
-  "versionName": "3.27.5",
+  "versionCode": 119,
+  "versionName": "3.27.6",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: audio stations could stall for over a minute with a full buffer. Their stream is not MPEG-TS, so the app now detects that and stops resuming at a byte offset, which was splicing two different live points together.",
-  "apkMd5": "49aa0ef1304e251ab0f2168578ff8fdb"
+  "notes": "Fixed: radio servers that report Content-Length 0 were treated as empty, so the app reconnected in a tight loop instead of playing. Also the non-TS notice is now logged once per channel, not for every segment.",
+  "apkMd5": "0c2f8d516bb63ad90baf623fccba0885"
 }
