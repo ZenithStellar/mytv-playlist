@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "3.27.7",
+  "versionCode": 121,
+  "versionName": "3.27.8",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: for audio stations that are not MPEG-TS, the app no longer reconnects by itself. It hands the stream end back to the player, which reconnects once cleanly instead of joining two live points together.",
-  "apkMd5": "7f7877ea40fb7f7824340f50a4f928c4"
+  "notes": "Fixed: the non-TS notice was logged for every media segment, flooding the diagnostics page. It is now written once per channel, and only for the streams where it changes behaviour.",
+  "apkMd5": "490647adbb230ce0a3bddf5aff38c7f7"
 }
