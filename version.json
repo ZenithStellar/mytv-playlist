@@ -1,7 +1,7 @@
 {
-  "versionCode": 129,
-  "versionName": "3.28.6",
+  "versionCode": 130,
+  "versionName": "3.28.7",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Added: a Test button when adding or editing a playlist. It downloads the playlist first, counts the channels and shows the result before you save, so a dead link is caught immediately.",
-  "apkMd5": "083de1151ed2b4805597728484807955"
+  "notes": "Changed: the channel search box has a new design. It now has a search icon, a clear button, and its border lights up when you type in it.",
+  "apkMd5": "79e78cac195cf203c72b97f5d5f47126"
 }
