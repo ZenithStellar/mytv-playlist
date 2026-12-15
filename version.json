@@ -1,7 +1,7 @@
 {
-  "versionCode": 132,
-  "versionName": "3.28.9",
+  "versionCode": 133,
+  "versionName": "3.29.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: playback now sits closer to live (25 seconds instead of 45). The old setting left only 15 seconds of room before the stream window moved past it, which made some radio channels jump forward.",
-  "apkMd5": "74aca70f2bfe40928c3fa84ef67d571f"
+  "notes": "Fixed: the speed reading for a channel was taken from the first second of the stream, so it showed a huge number that had nothing to do with the real bitrate. It is now measured over a rolling window, and radio shows its audio bitrate instead of a burst.",
+  "apkMd5": "f6b2728d4e92c0799c0574954717dc39"
 }
