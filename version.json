@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "3.28.7",
+  "versionCode": 131,
+  "versionName": "3.28.8",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
   "notes": "Changed: the channel search box has a new design. It now has a search icon, a clear button, and its border lights up when you type in it.",
-  "apkMd5": "79e78cac195cf203c72b97f5d5f47126"
+  "apkMd5": "71df570bb8ab4997e7b8528b5bd2f3c3"
 }
