@@ -1,7 +1,7 @@
 {
-  "versionCode": 125,
-  "versionName": "3.28.2",
+  "versionCode": 126,
+  "versionName": "3.28.3",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Added: a provider get.php playlist link now works when pasted as-is. The app reads the username and password from it and loads the account as an Xtream source, so an empty M3U export no longer blocks you.",
-  "apkMd5": "fe8cd966cd232c6ec62366960f8c7d52"
+  "notes": "Added: Xtream accounts that only serve over HTTPS are now supported. The transport follows the port in the link, so a provider that hands out an https:80 address still connects on plain HTTP.",
+  "apkMd5": "475d41b5427c90f8f4ba2c0edbe71cd7"
 }
