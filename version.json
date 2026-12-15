@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "3.28.3",
+  "versionCode": 127,
+  "versionName": "3.28.4",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Added: Xtream accounts that only serve over HTTPS are now supported. The transport follows the port in the link, so a provider that hands out an https:80 address still connects on plain HTTP.",
-  "apkMd5": "475d41b5427c90f8f4ba2c0edbe71cd7"
+  "notes": "Added: two extra sources appear in Playlists — Astro Sports (Astro Arena, Grandstand, Badminton, Cricket and SUKAN RTM) and Malaysia TV (TV1, TV2, Berita RTM, Astro Awani). Existing sources are kept.",
+  "apkMd5": "158b98edec6910abba51f6a9979850e9"
 }
