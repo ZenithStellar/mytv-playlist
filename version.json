@@ -1,7 +1,7 @@
 {
-  "versionCode": 135,
-  "versionName": "3.29.2",
+  "versionCode": 136,
+  "versionName": "3.29.3",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: a channel is no longer treated as unstable after a single stall. It now needs repeated or frequent stalls before the player adds a bigger buffer, so healthy channels start faster.",
-  "apkMd5": "344671bb4c4652fc6badb192aa987d5e"
+  "notes": "Changed: the Backup and restore screen has a new design. It lists the two actions as cards, shows how many sources the code contains, and checks a pasted code while you type so Restore is never a blind tap.",
+  "apkMd5": "b3547fb20aafbc74dbe5b7cfb26a25db"
 }
