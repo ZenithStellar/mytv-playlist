@@ -1,7 +1,7 @@
 {
-  "versionCode": 134,
-  "versionName": "3.29.1",
+  "versionCode": 135,
+  "versionName": "3.29.2",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: the update screen has a new design. It shows a clear status icon, the installed version and build number, and the version text no longer prints twice.",
-  "apkMd5": "6da79f45b265f718f4a1a90b644bdfdc"
+  "notes": "Changed: a channel is no longer treated as unstable after a single stall. It now needs repeated or frequent stalls before the player adds a bigger buffer, so healthy channels start faster.",
+  "apkMd5": "344671bb4c4652fc6badb192aa987d5e"
 }
