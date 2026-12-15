@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "3.28.4",
+  "versionCode": 128,
+  "versionName": "3.28.5",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Added: two extra sources appear in Playlists — Astro Sports (Astro Arena, Grandstand, Badminton, Cricket and SUKAN RTM) and Malaysia TV (TV1, TV2, Berita RTM, Astro Awani). Existing sources are kept.",
-  "apkMd5": "158b98edec6910abba51f6a9979850e9"
+  "notes": "Removed: the two extra playlist rows added earlier. Their channels are already inside the Default playlist, so the duplicate sources are deleted automatically.",
+  "apkMd5": "e109053b13110fe5b5fe7c1c72da8d29"
 }
