@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "3.29.0",
+  "versionCode": 134,
+  "versionName": "3.29.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: the speed reading for a channel was taken from the first second of the stream, so it showed a huge number that had nothing to do with the real bitrate. It is now measured over a rolling window, and radio shows its audio bitrate instead of a burst.",
-  "apkMd5": "f6b2728d4e92c0799c0574954717dc39"
+  "notes": "Changed: the update screen has a new design. It shows a clear status icon, the installed version and build number, and the version text no longer prints twice.",
+  "apkMd5": "6da79f45b265f718f4a1a90b644bdfdc"
 }
