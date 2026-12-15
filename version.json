@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "3.28.0",
+  "versionCode": 124,
+  "versionName": "3.28.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: a channel that had problems in the past is no longer punished forever. Its old error counts now halve every fourth successful open, so a station that was fixed returns to a quicker start.",
-  "apkMd5": "a8aa6afd094f11660f759e96db357c91"
+  "notes": "Fixed: a playlist refresh that failed (HTTP 403 or a TLS error) also stopped the channel that was playing. Playback is now stopped only after the playlist has actually loaded.",
+  "apkMd5": "38089404de47e5d70d50626413e86af3"
 }
