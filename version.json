@@ -1,7 +1,7 @@
 {
-  "versionCode": 124,
-  "versionName": "3.28.1",
+  "versionCode": 125,
+  "versionName": "3.28.2",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: a playlist refresh that failed (HTTP 403 or a TLS error) also stopped the channel that was playing. Playback is now stopped only after the playlist has actually loaded.",
-  "apkMd5": "38089404de47e5d70d50626413e86af3"
+  "notes": "Added: a provider get.php playlist link now works when pasted as-is. The app reads the username and password from it and loads the account as an Xtream source, so an empty M3U export no longer blocks you.",
+  "apkMd5": "fe8cd966cd232c6ec62366960f8c7d52"
 }
