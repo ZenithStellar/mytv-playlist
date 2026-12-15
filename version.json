@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "3.28.8",
+  "versionCode": 132,
+  "versionName": "3.28.9",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: the channel search box has a new design. It now has a search icon, a clear button, and its border lights up when you type in it.",
-  "apkMd5": "71df570bb8ab4997e7b8528b5bd2f3c3"
+  "notes": "Changed: playback now sits closer to live (25 seconds instead of 45). The old setting left only 15 seconds of room before the stream window moved past it, which made some radio channels jump forward.",
+  "apkMd5": "74aca70f2bfe40928c3fa84ef67d571f"
 }
