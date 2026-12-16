@@ -1,7 +1,7 @@
 {
-  "versionCode": 141,
-  "versionName": "3.29.8",
+  "versionCode": 142,
+  "versionName": "3.29.9",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: opening the channel list in landscape now shows only the categories, full width. The channel column appears after you pick a category.",
-  "apkMd5": "a787273de31af35e1ac563f48f16bed5"
+  "notes": "Changed: the channel list in landscape opens as a narrow category column and widens into two columns when you pick a category.",
+  "apkMd5": "9d7e385ff15a24dd092ac0d71e2f09c1"
 }
