@@ -1,7 +1,7 @@
 {
-  "versionCode": 151,
-  "versionName": "3.30.8",
+  "versionCode": 152,
+  "versionName": "3.30.9",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: a stream that freezes once is rebuilt faster if it freezes again, instead of every channel waiting the same fixed time.",
-  "apkMd5": "819934ef2ed6bc24de01f55dc5a21041"
+  "notes": "Fixed: when a live feed restarts its own stream on reconnect, the channel now reopens cleanly in a few seconds instead of freezing the picture while it tries to stitch the two streams together.",
+  "apkMd5": "a0b33c1c4a00d693907bfa256dcdb67c"
 }
