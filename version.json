@@ -1,7 +1,7 @@
 {
-  "versionCode": 138,
-  "versionName": "3.29.5",
+  "versionCode": 139,
+  "versionName": "3.29.6",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: the channels button in landscape did nothing when tapped. The list now slides in as intended.",
-  "apkMd5": "e58e09787fe804528bb26632272515f4"
+  "notes": "Fixed: categories in the landscape channel list could not be opened, so only the category names were visible. Tapping a category now shows its channels.",
+  "apkMd5": "7b7af405a6b303258e3e16850653b146"
 }
