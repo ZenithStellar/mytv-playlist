@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "3.29.7",
+  "versionCode": 141,
+  "versionName": "3.29.8",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: the landscape channel list now has two columns. Categories on the left, that category channels on the right, so you pick a category and the channels slide in beside it.",
-  "apkMd5": "cdb3b62c18e6357b54eab5f48546fe90"
+  "notes": "Changed: opening the channel list in landscape now shows only the categories, full width. The channel column appears after you pick a category.",
+  "apkMd5": "a787273de31af35e1ac563f48f16bed5"
 }
