@@ -1,7 +1,7 @@
 {
-  "versionCode": 148,
-  "versionName": "3.30.5",
+  "versionCode": 149,
+  "versionName": "3.30.6",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: the update sheet and the What's new sheet now show a single Close button when you are already on the latest version.",
-  "apkMd5": "7f4a0fb1cac40fdfabe49bbe182c2e6d"
+  "notes": "Fixed: the same update could be announced more than once (banner plus update sheet, auto check plus manual check). One notice per version now.",
+  "apkMd5": "180b15c9b50a52ab76bc691736194aa0"
 }
