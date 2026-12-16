@@ -1,7 +1,7 @@
 {
-  "versionCode": 136,
-  "versionName": "3.29.3",
+  "versionCode": 137,
+  "versionName": "3.29.4",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: the Backup and restore screen has a new design. It lists the two actions as cards, shows how many sources the code contains, and checks a pasted code while you type so Restore is never a blind tap.",
-  "apkMd5": "b3547fb20aafbc74dbe5b7cfb26a25db"
+  "notes": "Added: a channels button in landscape. Tap it and the channel list slides in over the video; tap a channel to switch, tap outside to close.",
+  "apkMd5": "b39d86bdb8b8e08bf65b9e012f23bc9c"
 }
