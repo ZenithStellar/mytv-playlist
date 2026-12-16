@@ -1,7 +1,7 @@
 {
-  "versionCode": 143,
-  "versionName": "3.30.0",
+  "versionCode": 144,
+  "versionName": "3.30.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: opening the channel list in landscape was slow and could crash. The category list is now cached, rows are recycled and the drawer no longer animates its own width.",
-  "apkMd5": "508eeca6ba069a3bf153aa4a7ac8f5a0"
+  "notes": "Fixed: the categories in the landscape channel list now use the same mapping as the main list (favourites, Xtro, Sport, Movie, News, Malaysia), instead of the playlist raw group names.",
+  "apkMd5": "b980134824ceffbf10483c9c82804568"
 }
