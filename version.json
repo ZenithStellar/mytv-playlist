@@ -1,7 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "3.30.6",
+  "versionCode": 150,
+  "versionName": "3.30.7",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: the same update could be announced more than once (banner plus update sheet, auto check plus manual check). One notice per version now.",
-  "apkMd5": "180b15c9b50a52ab76bc691736194aa0"
+  "notes": "Fixed: a channel could freeze while its buffer was already full (TNT Sports 4) and the app now rebuilds it instead of waiting. Also stopped printing nonsense buffer values for broken manifests.",
+  "apkMd5": "f67548cd3ec755d4e1d89198b56a9544"
 }
