@@ -1,7 +1,7 @@
 {
-  "versionCode": 153,
-  "versionName": "3.31.0",
+  "versionCode": 154,
+  "versionName": "3.31.1",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: when a source returns 401/403, the app no longer bounces between two sources of the same channel. It picks the working source or moves on.",
-  "apkMd5": "f8b242d324eb1ecf3143d762c2a631b9"
+  "notes": "Diagnostics: the log now records the audio format and any player volume change, so an inconsistent sound level can be traced instead of guessed.",
+  "apkMd5": "1f6afca18ff9b75c10feda6e0dc410f6"
 }
