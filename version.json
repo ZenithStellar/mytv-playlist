@@ -1,7 +1,7 @@
 {
-  "versionCode": 147,
-  "versionName": "3.30.4",
+  "versionCode": 148,
+  "versionName": "3.30.5",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: in the landscape channel list, tapping the category that is already open collapses its channels again, so one tap opens and closes it.",
-  "apkMd5": "d32bf80200ece386c807fb7b69c5fe47"
+  "notes": "Changed: the update sheet and the What's new sheet now show a single Close button when you are already on the latest version.",
+  "apkMd5": "7f4a0fb1cac40fdfabe49bbe182c2e6d"
 }
