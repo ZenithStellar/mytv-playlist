@@ -1,7 +1,7 @@
 {
-  "versionCode": 146,
-  "versionName": "3.30.3",
+  "versionCode": 147,
+  "versionName": "3.30.4",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: a channel whose buffer keeps filling while the picture is frozen now rebuilds itself after about 40 seconds instead of staying stuck. Reported on Astro Ceria Feed 2.",
-  "apkMd5": "8434a118f641f031da33f1b5d530102e"
+  "notes": "Changed: in the landscape channel list, tapping the category that is already open collapses its channels again, so one tap opens and closes it.",
+  "apkMd5": "d32bf80200ece386c807fb7b69c5fe47"
 }
