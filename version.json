@@ -1,7 +1,7 @@
 {
-  "versionCode": 152,
-  "versionName": "3.30.9",
+  "versionCode": 153,
+  "versionName": "3.31.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fixed: when a live feed restarts its own stream on reconnect, the channel now reopens cleanly in a few seconds instead of freezing the picture while it tries to stitch the two streams together.",
-  "apkMd5": "a0b33c1c4a00d693907bfa256dcdb67c"
+  "notes": "Fixed: when a source returns 401/403, the app no longer bounces between two sources of the same channel. It picks the working source or moves on.",
+  "apkMd5": "f8b242d324eb1ecf3143d762c2a631b9"
 }
