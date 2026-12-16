@@ -1,7 +1,7 @@
 {
-  "versionCode": 142,
-  "versionName": "3.29.9",
+  "versionCode": 143,
+  "versionName": "3.30.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Changed: the channel list in landscape opens as a narrow category column and widens into two columns when you pick a category.",
-  "apkMd5": "9d7e385ff15a24dd092ac0d71e2f09c1"
+  "notes": "Fixed: opening the channel list in landscape was slow and could crash. The category list is now cached, rows are recycled and the drawer no longer animates its own width.",
+  "apkMd5": "508eeca6ba069a3bf153aa4a7ac8f5a0"
 }
