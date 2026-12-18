@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Refresh ONLY the ClearKey license_key values in fermata.m3u from the
-assthru source (adg-cloud/astro).
+assthru source.
 
 Scope is deliberately narrow:
   - URLs are NEVER touched (no default_ott->default_primary upgrade, no
     linears2 /vsg/<blob>/ refresh) - those cannot be verified from CI and a
     wrong swap breaks a channel the phone can still play.
   - Entries are matched by a STABLE id, never by URL or by name:
-      linearjitp-playback.astro.com.my/dash-wv/linear/<ID>/
-      linears2-playback.astro.com.my/vsg/<blob>/dash-wv/<jitp-type>/<ID>/
+      <jitp-host>/dash-wv/linear/<ID>/
+      <s2-host>/vsg/<blob>/dash-wv/<jitp-type>/<ID>/
   - Only an EXISTING license_key line is rewritten. Nothing is added, nothing
     is removed, no entry is reordered.
 
@@ -21,15 +21,14 @@ import sys
 import urllib.request
 
 SRC_URLS = [
-    "https://raw.githubusercontent.com/adg-cloud/astro/refs/heads/main/astro.m3u",
     "https://tinyurl.com/assthru",
 ]
 TARGET = "fermata.m3u"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
 
-RE_LIN = re.compile(r"linearjitp-playback\.astro\.com\.my/dash-wv/linear/(\d+)/")
+RE_LIN = re.compile(r"[\w.-]+/dash-wv/linear/(\d+)/")
 RE_S2 = re.compile(
-    r"linears2-playback\.astro\.com\.my/vsg/[^/]+/dash-wv/(jitp-[a-z]+)/(\d+)/")
+    r"[\w.-]+/vsg/[^/]+/dash-wv/(jitp-[a-z]+)/(\d+)/")
 RE_KEY = re.compile(
     r"(license_key\s*=\s*)([0-9a-fA-F]{16,64})\s*:\s*([0-9a-fA-F]{16,64})")
 
