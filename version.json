@@ -1,7 +1,7 @@
 {
-  "versionCode": 154,
-  "versionName": "3.31.1",
+  "versionCode": 155,
+  "versionName": "3.32.0",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Diagnostics: the log now records the audio format and any player volume change, so an inconsistent sound level can be traced instead of guessed.",
-  "apkMd5": "1f6afca18ff9b75c10feda6e0dc410f6"
+  "notes": "Radio stations now show a branded station card with the drawn note glyph and station name instead of a blank black screen, and it disappears the moment the stream carries video.",
+  "apkMd5": "b98fd3e38c4649c612ff6d67df89060d"
 }
