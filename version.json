@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "3.32.1",
+  "versionCode": 158,
+  "versionName": "3.32.3",
   "apkUrl": "https://raw.githubusercontent.com/ZenithStellar/mytv-playlist/main/MyTV-IPTV.apk",
-  "notes": "Fix: the radio station card now appears on audio-only channels again - the player surface rebuild was detaching it, leaving a black screen.",
-  "apkMd5": "5fd769a48b96492d636a770d896bf344"
+  "notes": "The station card now stays on screen when zapping between radio stations instead of flashing black, and carries the MYTV IPTV brand.",
+  "apkMd5": "09240c3c94db7561fdb567693c02f23a"
 }
